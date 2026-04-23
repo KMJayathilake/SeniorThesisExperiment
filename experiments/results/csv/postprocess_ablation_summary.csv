@@ -1,0 +1,15 @@
+dataset,stage,runs_total,run_count,feasible_count,feasible_rate,median_energy,mean_energy,median_num_original_violations
+pilot,raw,27,27,0,0.0,238.0,242.74074074074073,5.0
+pilot,steepest,27,27,4,0.14814814814814814,22.0,19.25925925925926,1.0
+pilot,mqc,27,27,8,0.2962962962962963,12.0,15.777777777777779,1.0
+pilot,winner::raw,27,27,0,0.0,,,
+pilot,winner::steepest,27,27,19,0.7037037037037037,,,
+pilot,winner::mqc,27,27,8,0.2962962962962963,,,
+pilot,winner::rmqc,27,27,0,0.0,,,
+branch_smoke,raw,8,8,1,0.125,36.0,34.5,2.5
+branch_smoke,steepest,8,8,2,0.25,12.0,13.25,1.0
+branch_smoke,mqc,8,8,2,0.25,12.0,13.25,1.0
+branch_smoke,winner::raw,8,8,1,0.125,,,
+branch_smoke,winner::steepest,8,8,7,0.875,,,
+branch_smoke,winner::mqc,8,8,0,0.0,,,
+branch_smoke,winner::rmqc,8,8,0,0.0,,,

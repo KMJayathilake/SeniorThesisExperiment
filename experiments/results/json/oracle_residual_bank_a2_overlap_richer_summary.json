@@ -1,0 +1,15 @@
+{
+  "instance_source_type": "oracle_residual_generator",
+  "base_seed": 33445,
+  "families": [
+    "a2_overlap_rich_low_enc",
+    "a2_overlap_rich_high_enc"
+  ],
+  "funnel": {
+    "candidates_generated": 440,
+    "rejected_prebuild": 25,
+    "rejected_postbuild": 405,
+    "rejected_selection": 7,
+    "kept": 3
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "run_id": "a2_overlap_rich_low_enc-seed1244473604-simulated_annealing-3672e67015",
+  "bank_id": "a2_overlap_rich_low_enc-seed1244473604",
+  "instance_source_type": "oracle_residual_generator",
+  "qubo_params": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 25.77243409998482,
+  "best_energy": 8.0,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": true,
+    "encoding_ok": true,
+    "full_unsat_count": 1,
+    "full_unsat_rate": 0.1,
+    "hamming_to_x_true": 2
+  }
+}

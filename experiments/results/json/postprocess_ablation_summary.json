@@ -1,0 +1,78 @@
+{
+  "datasets": [
+    {
+      "label": "pilot",
+      "runs_total": 27,
+      "by_stage": [
+        {
+          "stage": "raw",
+          "run_count": 27,
+          "feasible_count": 0,
+          "feasible_rate": 0.0,
+          "median_energy": 238.0,
+          "mean_energy": 242.74074074074073,
+          "median_num_original_violations": 5.0
+        },
+        {
+          "stage": "steepest",
+          "run_count": 27,
+          "feasible_count": 4,
+          "feasible_rate": 0.14814814814814814,
+          "median_energy": 22.0,
+          "mean_energy": 19.25925925925926,
+          "median_num_original_violations": 1.0
+        },
+        {
+          "stage": "mqc",
+          "run_count": 27,
+          "feasible_count": 8,
+          "feasible_rate": 0.2962962962962963,
+          "median_energy": 12.0,
+          "mean_energy": 15.777777777777779,
+          "median_num_original_violations": 1.0
+        }
+      ],
+      "winner_stage_counts": {
+        "steepest": 19,
+        "mqc": 8
+      }
+    },
+    {
+      "label": "branch_smoke",
+      "runs_total": 8,
+      "by_stage": [
+        {
+          "stage": "raw",
+          "run_count": 8,
+          "feasible_count": 1,
+          "feasible_rate": 0.125,
+          "median_energy": 36.0,
+          "mean_energy": 34.5,
+          "median_num_original_violations": 2.5
+        },
+        {
+          "stage": "steepest",
+          "run_count": 8,
+          "feasible_count": 2,
+          "feasible_rate": 0.25,
+          "median_energy": 12.0,
+          "mean_energy": 13.25,
+          "median_num_original_violations": 1.0
+        },
+        {
+          "stage": "mqc",
+          "run_count": 8,
+          "feasible_count": 2,
+          "feasible_rate": 0.25,
+          "median_energy": 12.0,
+          "mean_energy": 13.25,
+          "median_num_original_violations": 1.0
+        }
+      ],
+      "winner_stage_counts": {
+        "steepest": 7,
+        "raw": 1
+      }
+    }
+  ]
+}

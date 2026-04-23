@@ -1,0 +1,380 @@
+{
+  "status": "ok",
+  "runs": [
+    {
+      "situation": "a1_easy",
+      "kind": "direct_qpu",
+      "config": "configs/all_situations/qpu_direct_a1_easy_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_pilot",
+        "--config",
+        "configs/all_situations/qpu_direct_a1_easy_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_easy",
+      "kind": "chain_aware_c1",
+      "config": "configs/all_situations/qpu_chain_aware_c1_a1_easy_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c1_a1_easy_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_easy",
+      "kind": "chain_aware_c2",
+      "config": "configs/all_situations/qpu_chain_aware_c2_a1_easy_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c2_a1_easy_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_easy",
+      "kind": "chain_aware_greedy",
+      "config": "configs/all_situations/qpu_chain_aware_greedy_a1_easy_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_greedy",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_greedy_a1_easy_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_easy",
+      "kind": "hybrid",
+      "config": "configs/all_situations/qpu_hybrid_a1_easy_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_hybrid_pilot",
+        "--config",
+        "configs/all_situations/qpu_hybrid_a1_easy_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_mixed",
+      "kind": "direct_qpu",
+      "config": "configs/all_situations/qpu_direct_a1_mixed_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_pilot",
+        "--config",
+        "configs/all_situations/qpu_direct_a1_mixed_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_mixed",
+      "kind": "chain_aware_c1",
+      "config": "configs/all_situations/qpu_chain_aware_c1_a1_mixed_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c1_a1_mixed_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_mixed",
+      "kind": "chain_aware_c2",
+      "config": "configs/all_situations/qpu_chain_aware_c2_a1_mixed_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c2_a1_mixed_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_mixed",
+      "kind": "chain_aware_greedy",
+      "config": "configs/all_situations/qpu_chain_aware_greedy_a1_mixed_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_greedy",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_greedy_a1_mixed_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_mixed",
+      "kind": "hybrid",
+      "config": "configs/all_situations/qpu_hybrid_a1_mixed_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_hybrid_pilot",
+        "--config",
+        "configs/all_situations/qpu_hybrid_a1_mixed_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_hard_small",
+      "kind": "direct_qpu",
+      "config": "configs/all_situations/qpu_direct_a1_hard_small_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_pilot",
+        "--config",
+        "configs/all_situations/qpu_direct_a1_hard_small_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_hard_small",
+      "kind": "chain_aware_c1",
+      "config": "configs/all_situations/qpu_chain_aware_c1_a1_hard_small_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c1_a1_hard_small_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_hard_small",
+      "kind": "chain_aware_c2",
+      "config": "configs/all_situations/qpu_chain_aware_c2_a1_hard_small_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c2_a1_hard_small_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_hard_small",
+      "kind": "chain_aware_greedy",
+      "config": "configs/all_situations/qpu_chain_aware_greedy_a1_hard_small_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_greedy",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_greedy_a1_hard_small_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a1_hard_small",
+      "kind": "hybrid",
+      "config": "configs/all_situations/qpu_hybrid_a1_hard_small_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_hybrid_pilot",
+        "--config",
+        "configs/all_situations/qpu_hybrid_a1_hard_small_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_near_oracle",
+      "kind": "direct_qpu",
+      "config": "configs/all_situations/qpu_direct_a2_near_oracle_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_pilot",
+        "--config",
+        "configs/all_situations/qpu_direct_a2_near_oracle_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_near_oracle",
+      "kind": "chain_aware_c1",
+      "config": "configs/all_situations/qpu_chain_aware_c1_a2_near_oracle_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c1_a2_near_oracle_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_near_oracle",
+      "kind": "chain_aware_c2",
+      "config": "configs/all_situations/qpu_chain_aware_c2_a2_near_oracle_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c2_a2_near_oracle_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_near_oracle",
+      "kind": "chain_aware_greedy",
+      "config": "configs/all_situations/qpu_chain_aware_greedy_a2_near_oracle_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_greedy",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_greedy_a2_near_oracle_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_near_oracle",
+      "kind": "hybrid",
+      "config": "configs/all_situations/qpu_hybrid_a2_near_oracle_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_hybrid_pilot",
+        "--config",
+        "configs/all_situations/qpu_hybrid_a2_near_oracle_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_overlap_slice",
+      "kind": "direct_qpu",
+      "config": "configs/all_situations/qpu_direct_a2_overlap_slice_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_pilot",
+        "--config",
+        "configs/all_situations/qpu_direct_a2_overlap_slice_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_overlap_slice",
+      "kind": "chain_aware_c1",
+      "config": "configs/all_situations/qpu_chain_aware_c1_a2_overlap_slice_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c1_a2_overlap_slice_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_overlap_slice",
+      "kind": "chain_aware_c2",
+      "config": "configs/all_situations/qpu_chain_aware_c2_a2_overlap_slice_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_branch",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_c2_a2_overlap_slice_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_overlap_slice",
+      "kind": "chain_aware_greedy",
+      "config": "configs/all_situations/qpu_chain_aware_greedy_a2_overlap_slice_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_chain_aware_greedy",
+        "--config",
+        "configs/all_situations/qpu_chain_aware_greedy_a2_overlap_slice_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "situation": "a2_overlap_slice",
+      "kind": "hybrid",
+      "config": "configs/all_situations/qpu_hybrid_a2_overlap_slice_post.json",
+      "cmd": [
+        "python",
+        "-m",
+        "runner.run_qpu_hybrid_pilot",
+        "--config",
+        "configs/all_situations/qpu_hybrid_a2_overlap_slice_post.json"
+      ],
+      "returncode": 0,
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "sample_count": 48,
+  "representative_count": 12,
+  "logical_n_total": {
+    "min": 30,
+    "median": 38.0,
+    "max": 41
+  },
+  "ancilla_breakdown": {
+    "Achain_median": 8.0,
+    "Axor_median": 8.0,
+    "Aenc_median": 4.0
+  },
+  "embedding_attempted": true,
+  "embedding_backend": "minorminer+dwave_networkx.pegasus_graph(16)",
+  "embedding_summary": {
+    "success_count": 12,
+    "failure_count": 0,
+    "mean_chain_length": 1.4430379746835442,
+    "max_chain_length": 3,
+    "mean_physical_qubits": 47.5
+  },
+  "notes": [
+    "Embedding uses surrogate random graph per logical size; treat as screening signal, not final embedding guarantee."
+  ]
+}

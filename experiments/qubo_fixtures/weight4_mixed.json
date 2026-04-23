@@ -1,0 +1,31 @@
+{
+  "name": "weight4_mixed",
+  "description": "Weight-4 row with one full and one partial coefficient triple.",
+  "residual_system": {
+    "residual_index_map": [0, 1, 2, 3],
+    "rows": [
+      {"support": [0, 1, 2, 3], "rhs": 1, "probe_id": "fx3-r0"}
+    ],
+    "unary_fixes": {},
+    "dropped_row_count": 0
+  },
+  "bp_result": {
+    "posterior_llr": [0.0, 0.0, 0.0, 0.0],
+    "hard_bits_override": {"0": 0, "1": 0, "2": 0, "3": 0}
+  },
+  "qubo_config": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 6.0,
+    "mu_encoding": 8.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 4.0
+  },
+  "expected": {
+    "chain_ancilla_count": 2,
+    "product_ancilla_count": 2,
+    "encoding_ancilla_count": 1
+  }
+}
+

@@ -1,0 +1,5 @@
+mode,bank_count,mean_accepted,mean_reduced_pass,mean_full_unsat,mean_hamming,mean_runtime_sec_per_bank,mean_submissions_per_bank,post_accept_rate,post_found_verified_rate
+hybrid,5,1.0,1.0,0.0,3.2,3.793890359997749,1.0,1.0,1.0
+chain_aware_c1_post,5,0.0008,0.0028,0.39394285714285726,8.0,0.688741180015495,4.0,0.2,0.2
+chain_aware_c2_post,5,0.009600000000000001,0.010400000000000001,0.3804238095238096,3.8,1.1875281599874143,8.0,1.0,1.0
+chain_aware_greedy_post,5,0.0016,0.002,0.4109999999999999,6.0,0.5374403399997391,4.0,0.4,0.4

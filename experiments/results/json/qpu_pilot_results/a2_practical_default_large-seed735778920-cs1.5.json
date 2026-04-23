@@ -1,0 +1,34 @@
+{
+  "bank_id": "a2_practical_default_large-seed735778920",
+  "chain_strength": 1.5,
+  "sample_kwargs": {
+    "num_reads": 150,
+    "chain_strength": 1.5,
+    "auto_scale": true
+  },
+  "summary": {
+    "bank_id": "a2_practical_default_large-seed735778920",
+    "instance_source_type": "oracle_residual_generator",
+    "chain_strength": 1.5,
+    "num_reads": 150,
+    "num_spin_reversal_transforms": 0,
+    "auto_scale": true,
+    "qpu_solver_id": "Advantage_system4.1;graph_id=01d07086e1",
+    "qpu_runtime_sec": 0.09077440001419745,
+    "qpu_best_energy": 60.0,
+    "qpu_found_verified": false,
+    "qpu_best_verified_energy": null,
+    "qpu_best_verified_hamming": null,
+    "qpu_accepted_rate_samples": 0.0,
+    "qpu_reduced_pass_rate_samples": 0.0,
+    "qpu_mean_full_unsat_rate_samples": 0.42428571428571427,
+    "qpu_mean_chain_break_fraction": 0.13977777777777775,
+    "qubo_N_total": 30,
+    "qubo_Achain": 6,
+    "qubo_Axor": 6,
+    "qubo_Aenc": 4,
+    "r": 14,
+    "m_prime": 14
+  },
+  "solver_identity": "Advantage_system4.1;graph_id=01d07086e1"
+}

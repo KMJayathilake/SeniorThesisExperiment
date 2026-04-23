@@ -1,0 +1,7 @@
+{
+  "qpu_csv": "experiments/results/csv/qpu_pilot_results_tuning.csv",
+  "out_per_setting_csv": "experiments/results/csv/qpu_chain_structure_per_setting.csv",
+  "out_per_bank_csv": "experiments/results/csv/qpu_chain_structure_per_bank.csv",
+  "out_json": "experiments/results/json/qpu_chain_structure_features_summary.json"
+}
+

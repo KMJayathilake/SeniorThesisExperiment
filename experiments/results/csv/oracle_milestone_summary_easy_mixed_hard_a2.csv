@@ -1,0 +1,5 @@
+tier,bank_size,bank_qubo_n_min,bank_qubo_n_median,bank_qubo_n_max,rows_exhaustive,rows_sa,overlap_count,acceptance_agreement_rate,reduced_verify_agreement_rate,median_abs_hamming_gap,first_disagreement_count,first_nonzero_violation_count,accepted_rate_exhaustive,accepted_rate_sa,full_unsat_rate_exhaustive,full_unsat_rate_sa,first_tier_with_nonperfect_agreement,first_tier_with_nonzero_violation,first_tier_with_acceptance_drop,first_tier_with_solver_divergence,first_tier_with_shared_degradation
+A1_easy,30,4,5.0,6,240,240,240,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0.0,none,A2_near_oracle,A2_near_oracle,none,A2_near_oracle
+A1_mixed,12,7,9.5,11,96,96,96,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0.0,none,A2_near_oracle,A2_near_oracle,none,A2_near_oracle
+A1_hard_small,4,16,19.0,20,32,32,32,1.0,1.0,0.0,0,0,1.0,1.0,0.0,0.0,none,A2_near_oracle,A2_near_oracle,none,A2_near_oracle
+A2_near_oracle,12,28,33.5,37,0,96,0,0.0,0.0,0.0,0,27,,0.71875,,0.017714533730158723,none,A2_near_oracle,A2_near_oracle,none,A2_near_oracle

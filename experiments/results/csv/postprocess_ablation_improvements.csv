@@ -1,0 +1,13 @@
+dataset,metric,transition,n_runs,improved_count,equal_count,worse_count,median_delta,mean_delta,median_delta_ci95_lo,median_delta_ci95_hi,mean_delta_ci95_lo,mean_delta_ci95_hi
+pilot,energy_delta,raw_to_steepest,27,27,0,0,202.0,223.4814814814815,60.0,324.0,160.5185185185185,291.05370370370366
+pilot,feasible_rate_lift,raw_to_steepest,27,4,23,0,,0.14814814814814814,,,0.037037037037037035,0.2962962962962963
+pilot,energy_delta,steepest_to_mqc,27,8,19,0,0.0,3.4814814814814814,0.0,0.0,1.4074074074074074,5.777777777777778
+pilot,feasible_rate_lift,steepest_to_mqc,27,4,23,0,,0.14814814814814814,,,0.037037037037037035,0.2962962962962963
+pilot,energy_delta,raw_to_mqc,27,27,0,0,202.0,226.96296296296296,70.0,324.0,161.02592592592592,300.9962962962963
+pilot,feasible_rate_lift,raw_to_mqc,27,8,19,0,,0.2962962962962963,,,0.1111111111111111,0.48148148148148145
+branch_smoke,energy_delta,raw_to_steepest,8,7,1,0,19.0,21.25,12.0,36.0,12.25,31.506249999999994
+branch_smoke,feasible_rate_lift,raw_to_steepest,8,1,7,0,,0.125,,,0.0,0.375
+branch_smoke,energy_delta,steepest_to_mqc,8,0,8,0,0.0,0.0,0.0,0.0,0.0,0.0
+branch_smoke,feasible_rate_lift,steepest_to_mqc,8,0,8,0,,0.0,,,0.0,0.0
+branch_smoke,energy_delta,raw_to_mqc,8,7,1,0,19.0,21.25,12.0,36.0,12.25,31.75
+branch_smoke,feasible_rate_lift,raw_to_mqc,8,1,7,0,,0.125,,,0.0,0.375

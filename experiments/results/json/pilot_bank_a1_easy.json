@@ -1,0 +1,21 @@
+{
+  "instances": [
+    {
+      "bank_id": "a1_easy-seed1016641002"
+    },
+    {
+      "bank_id": "a1_easy-seed1070889713"
+    },
+    {
+      "bank_id": "a1_easy-seed1198399760"
+    },
+    {
+      "bank_id": "a1_easy-seed1218704077"
+    },
+    {
+      "bank_id": "a1_easy-seed1284858263"
+    }
+  ],
+  "bank_dir": "experiments/frozen_banks_oracle_residual_ultra_tiny",
+  "count": 5
+}

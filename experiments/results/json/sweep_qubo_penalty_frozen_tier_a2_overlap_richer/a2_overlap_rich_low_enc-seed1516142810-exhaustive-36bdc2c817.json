@@ -1,0 +1,27 @@
+{
+  "run_id": "a2_overlap_rich_low_enc-seed1516142810-exhaustive-36bdc2c817",
+  "bank_id": "a2_overlap_rich_low_enc-seed1516142810",
+  "instance_source_type": "oracle_residual_generator",
+  "qubo_params": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.1,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "exhaustive",
+  "solve_time_sec": 257.81388850000803,
+  "best_energy": -1.2000000000000455,
+  "verification": {
+    "accepted": true,
+    "reason": "accepted",
+    "reduced_ok": true,
+    "unary_ok": true,
+    "encoding_ok": true,
+    "full_unsat_count": 0,
+    "full_unsat_rate": 0.0,
+    "hamming_to_x_true": 0
+  }
+}

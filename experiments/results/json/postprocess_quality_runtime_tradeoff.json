@@ -1,0 +1,30 @@
+{
+  "datasets": [
+    {
+      "label": "pilot",
+      "runs": 27,
+      "mqc_improved_over_steepest_count": 4,
+      "rmqc_improved_over_mqc_count": 0,
+      "best_stage_reached_counts": {
+        "mqc": 27
+      },
+      "final_winner_stage_counts": {
+        "steepest": 19,
+        "mqc": 8
+      }
+    },
+    {
+      "label": "branch_smoke",
+      "runs": 8,
+      "mqc_improved_over_steepest_count": 0,
+      "rmqc_improved_over_mqc_count": 0,
+      "best_stage_reached_counts": {
+        "mqc": 8
+      },
+      "final_winner_stage_counts": {
+        "steepest": 7,
+        "raw": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "timestamp_utc": "2026-04-20T10:23:35.463241+00:00",
+  "promoted_practical_default": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "decision": "Direct QPU deprioritized for full promoted practical family.",
+  "input_summaries": {
+    "qpu_tuning_summary": {
+      "rows": 4,
+      "best_setting": {
+        "chain_strength": 2.0,
+        "auto_scale": true,
+        "num_spin_reversal_transforms": 0,
+        "accepted_rate": 0.0007407407407407333,
+        "reduced_pass_rate": 0.0007407407407407333,
+        "mean_full_unsat_rate": 0.47505318138651464,
+        "median_best_verified_hamming": 16.0,
+        "mean_chain_break_fraction": 0.16026206041300173,
+        "mean_runtime_sec": 0.16007121111033482,
+        "sample_count": 9,
+        "unique_bank_count": 9
+      },
+      "failure_counts_by_type": {},
+      "successful_rows": 36,
+      "total_rows": 36
+    },
+    "qpu_chainbreak_summary": {
+      "rows": 36,
+      "unique_bank_count": 9,
+      "per_chain_rows": 4,
+      "per_bin_rows": 3,
+      "per_bank_rows": 9,
+      "chain_break_fraction": {
+        "mean": 0.14469502438628182,
+        "median": 0.14378289473684205,
+        "min": 0.0596747967479674,
+        "max": 0.2693333333333333
+      },
+      "best_chain_setting": {
+        "chain_strength": 2.0,
+        "auto_scale": true,
+        "num_spin_reversal_transforms": 0,
+        "mean_chain_break_fraction": 0.16026206041300173,
+        "median_chain_break_fraction": 0.1953333333333333,
+        "accepted_rate": 0.0007407407407407333,
+        "reduced_pass_rate": 0.0007407407407407333,
+        "mean_full_unsat_rate": 0.47505318138651464,
+        "median_best_verified_hamming": 16.0,
+        "sample_count": 9,
+        "unique_bank_count": 9
+      }
+    },
+    "qpu_vs_sa_summary": {
+      "sample_count": 9,
+      "mean_delta_accepted_rate_qpu_minus_sa": -0.9985185185185185,
+      "mean_delta_reduced_rate_qpu_minus_sa": -0.9962962962962963,
+      "mean_delta_unsat_qpu_minus_sa": 0.4229995025550581,
+      "median_delta_hamming_qpu_minus_sa": 0.5,
+      "qpu_beats_sa_on_acceptance_count": 0,
+      "qpu_beats_sa_on_unsat_count": 0
+    },
+    "qpu_easy_subset_replay_summary": {
+      "sample_count": 5,
+      "mean_delta_accepted_rate_qpu_minus_sa": -1.0,
+      "mean_delta_reduced_rate_qpu_minus_sa": -0.9996,
+      "mean_delta_unsat_qpu_minus_sa": 0.4201047619047619,
+      "median_delta_hamming_qpu_minus_sa": null,
+      "qpu_beats_sa_on_acceptance_count": 0,
+      "qpu_beats_sa_on_unsat_count": 0
+    }
+  },
+  "artifacts": [
+    {
+      "path": "experiments/results/json/qpu_pilot_tuning_summary.json",
+      "exists": true,
+      "size_bytes": 557,
+      "modified_utc": "2026-04-20T09:42:05.012801+00:00"
+    },
+    {
+      "path": "experiments/results/json/qpu_chainbreak_diagnostics_summary.json",
+      "exists": true,
+      "size_bytes": 758,
+      "modified_utc": "2026-04-20T09:50:53.055785+00:00"
+    },
+    {
+      "path": "experiments/results/json/qpu_vs_sa_per_bank_summary.json",
+      "exists": true,
+      "size_bytes": 334,
+      "modified_utc": "2026-04-20T09:50:53.137127+00:00"
+    },
+    {
+      "path": "experiments/results/json/qpu_vs_sa_per_bank_easy_subset_replay_summary.json",
+      "exists": true,
+      "size_bytes": 307,
+      "modified_utc": "2026-04-20T09:57:41.762218+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_pilot_results_tuning.csv",
+      "exists": true,
+      "size_bytes": 12488,
+      "modified_utc": "2026-04-20T09:42:03.602138+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_pilot_tuning_summary.csv",
+      "exists": true,
+      "size_bytes": 664,
+      "modified_utc": "2026-04-20T09:42:05.012801+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_chainbreak_per_chain.csv",
+      "exists": true,
+      "size_bytes": 672,
+      "modified_utc": "2026-04-20T09:50:53.049887+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_chainbreak_bins.csv",
+      "exists": true,
+      "size_bytes": 437,
+      "modified_utc": "2026-04-20T09:50:53.051725+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_chainbreak_per_bank.csv",
+      "exists": true,
+      "size_bytes": 1582,
+      "modified_utc": "2026-04-20T09:50:53.055785+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_vs_sa_per_bank.csv",
+      "exists": true,
+      "size_bytes": 1813,
+      "modified_utc": "2026-04-20T09:50:53.137127+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_easy_subset_bank.csv",
+      "exists": true,
+      "size_bytes": 938,
+      "modified_utc": "2026-04-20T09:57:13.683428+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_pilot_results_easy_subset_replay.csv",
+      "exists": true,
+      "size_bytes": 3907,
+      "modified_utc": "2026-04-20T09:57:40.533095+00:00"
+    },
+    {
+      "path": "experiments/results/csv/qpu_vs_sa_per_bank_easy_subset_replay.csv",
+      "exists": true,
+      "size_bytes": 1063,
+      "modified_utc": "2026-04-20T09:57:41.762218+00:00"
+    }
+  ]
+}

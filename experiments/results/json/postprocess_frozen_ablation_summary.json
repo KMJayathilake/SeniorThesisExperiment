@@ -1,0 +1,139 @@
+{
+  "arms": [
+    {
+      "arm": "raw",
+      "run_count": 27,
+      "feasible_count": 0,
+      "feasible_rate": 0.0,
+      "mean_winner_energy": 231.85185185185185,
+      "median_winner_energy": 118.0,
+      "mean_runtime_ms": 1.1181074121311583,
+      "median_runtime_ms": 1.080199988791719,
+      "mean_time_chain_repair_ms": 0.0010592576237050037,
+      "mean_time_deduplicate_ms": 1.1143888911680766,
+      "mean_time_steepest_ms": 0.0,
+      "mean_time_mqc_ms": 0.0018962988785157003,
+      "mean_time_rmqc_ms": 0.000762964460860741,
+      "mqc_improved_over_steepest_count": 0,
+      "rmqc_improved_over_mqc_count": 0,
+      "winner_stage_counts_json": "{\"raw\":27}",
+      "feasible_rate_lift_vs_raw": 0.0,
+      "mean_runtime_delta_vs_raw_ms": 0.0
+    },
+    {
+      "arm": "chain_repair_only",
+      "run_count": 27,
+      "feasible_count": 0,
+      "feasible_rate": 0.0,
+      "mean_winner_energy": 216.0,
+      "median_winner_energy": 94.0,
+      "mean_runtime_ms": 1.0847074078844376,
+      "median_runtime_ms": 1.0194999631494284,
+      "mean_time_chain_repair_ms": 0.0010185187285834446,
+      "mean_time_deduplicate_ms": 1.0814111058910687,
+      "mean_time_steepest_ms": 0.0,
+      "mean_time_mqc_ms": 0.0018703749110162778,
+      "mean_time_rmqc_ms": 0.0004074083537690741,
+      "mqc_improved_over_steepest_count": 0,
+      "rmqc_improved_over_mqc_count": 0,
+      "winner_stage_counts_json": "{\"raw\":27}",
+      "feasible_rate_lift_vs_raw": 0.0,
+      "mean_runtime_delta_vs_raw_ms": -0.03340000424672063
+    },
+    {
+      "arm": "steepest",
+      "run_count": 27,
+      "feasible_count": 11,
+      "feasible_rate": 0.4074074074074074,
+      "mean_winner_energy": 16.14814814814815,
+      "median_winner_energy": 10.0,
+      "mean_runtime_ms": 12.178259260340214,
+      "median_runtime_ms": 8.025199960684404,
+      "mean_time_chain_repair_ms": 0.0010185198065030961,
+      "mean_time_deduplicate_ms": 1.4956444426422455,
+      "mean_time_steepest_ms": 10.67397777633569,
+      "mean_time_mqc_ms": 0.006896295990035989,
+      "mean_time_rmqc_ms": 0.0007222255657391963,
+      "mqc_improved_over_steepest_count": 0,
+      "rmqc_improved_over_mqc_count": 0,
+      "winner_stage_counts_json": "{\"steepest\":27}",
+      "feasible_rate_lift_vs_raw": 0.4074074074074074,
+      "mean_runtime_delta_vs_raw_ms": 11.060151848209056
+    },
+    {
+      "arm": "mqc",
+      "run_count": 27,
+      "feasible_count": 14,
+      "feasible_rate": 0.5185185185185185,
+      "mean_winner_energy": 11.185185185185185,
+      "median_winner_energy": 0.0,
+      "mean_runtime_ms": 526.9487074110657,
+      "median_runtime_ms": 530.3387999883853,
+      "mean_time_chain_repair_ms": 0.0019888910982343447,
+      "mean_time_deduplicate_ms": 2.8306777757178576,
+      "mean_time_steepest_ms": 21.965125927063465,
+      "mean_time_mqc_ms": 502.1482592629683,
+      "mean_time_rmqc_ms": 0.002655554217872752,
+      "mqc_improved_over_steepest_count": 3,
+      "rmqc_improved_over_mqc_count": 0,
+      "winner_stage_counts_json": "{\"steepest\":22,\"mqc\":5}",
+      "feasible_rate_lift_vs_raw": 0.5185185185185185,
+      "mean_runtime_delta_vs_raw_ms": 525.8305999989345
+    },
+    {
+      "arm": "rmqc5",
+      "run_count": 27,
+      "feasible_count": 10,
+      "feasible_rate": 0.37037037037037035,
+      "mean_winner_energy": 13.481481481481481,
+      "median_winner_energy": 12.0,
+      "mean_runtime_ms": 2662.368966670733,
+      "median_runtime_ms": 3220.0627999554854,
+      "mean_time_chain_repair_ms": 0.003466672583103674,
+      "mean_time_deduplicate_ms": 2.509122220713093,
+      "mean_time_steepest_ms": 17.649025926840732,
+      "mean_time_mqc_ms": 432.6475074070644,
+      "mean_time_rmqc_ms": 2209.5598444435313,
+      "mqc_improved_over_steepest_count": 1,
+      "rmqc_improved_over_mqc_count": 0,
+      "winner_stage_counts_json": "{\"steepest\":19,\"mqc\":5,\"rmqc\":3}",
+      "feasible_rate_lift_vs_raw": 0.37037037037037035,
+      "mean_runtime_delta_vs_raw_ms": 2661.250859258602
+    }
+  ],
+  "details": [
+    {
+      "arm": "raw",
+      "winner_stage_counts": {
+        "raw": 27
+      }
+    },
+    {
+      "arm": "chain_repair_only",
+      "winner_stage_counts": {
+        "raw": 27
+      }
+    },
+    {
+      "arm": "steepest",
+      "winner_stage_counts": {
+        "steepest": 27
+      }
+    },
+    {
+      "arm": "mqc",
+      "winner_stage_counts": {
+        "steepest": 22,
+        "mqc": 5
+      }
+    },
+    {
+      "arm": "rmqc5",
+      "winner_stage_counts": {
+        "steepest": 19,
+        "mqc": 5,
+        "rmqc": 3
+      }
+    }
+  ]
+}

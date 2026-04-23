@@ -1,0 +1,12 @@
+{
+  "instances": [
+    {
+      "bank_id": "a2_overlap_slice-seed603209932"
+    },
+    {
+      "bank_id": "a2_overlap_slice-seed842316905"
+    }
+  ],
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_overlap_slice",
+  "count": 2
+}

@@ -1,0 +1,183 @@
+{
+  "raw_sample_count": 150,
+  "after_chain_repair_count": 6,
+  "after_dedup_count": 6,
+  "after_steepest_count": 6,
+  "after_mqc_count": 1,
+  "after_rmqc_count": 0,
+  "timings_ms": [
+    {
+      "stage": "chain_repair",
+      "duration_ms": 0.001500011421740055
+    },
+    {
+      "stage": "deduplicate",
+      "duration_ms": 0.025800021830946207
+    },
+    {
+      "stage": "steepest_descent",
+      "duration_ms": 0.7809000089764595
+    },
+    {
+      "stage": "mqc",
+      "duration_ms": 1.1340000201016665
+    },
+    {
+      "stage": "rmqc",
+      "duration_ms": 0.000900006853044033
+    }
+  ],
+  "diagnostics": {
+    "raw_embedding": null,
+    "steepest_descent": [
+      {
+        "in": 0.0,
+        "out": 0.0,
+        "delta": 0.0,
+        "changed": true
+      },
+      {
+        "in": 10.0,
+        "out": 10.0,
+        "delta": 0.0,
+        "changed": true
+      },
+      {
+        "in": 12.0,
+        "out": 10.0,
+        "delta": -2.0,
+        "changed": true
+      },
+      {
+        "in": 12.0,
+        "out": 0.0,
+        "delta": -12.0,
+        "changed": true
+      },
+      {
+        "in": 22.0,
+        "out": 10.0,
+        "delta": -12.0,
+        "changed": true
+      },
+      {
+        "in": 24.0,
+        "out": 10.0,
+        "delta": -14.0,
+        "changed": true
+      }
+    ],
+    "mqc": {
+      "layers": [
+        {
+          "round": 0,
+          "size_in": 6,
+          "size_out": 3,
+          "min_energy_in": 48.0
+        },
+        {
+          "round": 1,
+          "size_in": 3,
+          "size_out": 2,
+          "min_energy_in": 48.0
+        },
+        {
+          "round": 2,
+          "size_in": 2,
+          "size_out": 1,
+          "min_energy_in": 48.0
+        }
+      ],
+      "final_energy": 48.0
+    },
+    "stage_total_counts": {
+      "steepest": 1,
+      "mqc": 1,
+      "raw": 1
+    },
+    "stage_feasible_counts": {
+      "steepest": 1,
+      "mqc": 1
+    },
+    "stage_best": {
+      "raw": {
+        "candidate_id": "raw_dedup_best",
+        "feasible": false,
+        "logical_energy": 58.0,
+        "num_original_violations": 4,
+        "num_gadget_violations": 0,
+        "accepted_thesis": false,
+        "reduced_ok": false,
+        "unary_ok": false,
+        "encoding_ok": true,
+        "full_unsat_rate": 0.8,
+        "hamming_to_x_true": 2
+      },
+      "steepest": {
+        "candidate_id": "steepest_best",
+        "feasible": true,
+        "logical_energy": 0.0,
+        "num_original_violations": 0,
+        "num_gadget_violations": 0,
+        "accepted_thesis": true,
+        "reduced_ok": true,
+        "unary_ok": true,
+        "encoding_ok": true,
+        "full_unsat_rate": 0.0,
+        "hamming_to_x_true": 0
+      },
+      "mqc": {
+        "candidate_id": "mqc_final",
+        "feasible": true,
+        "logical_energy": 0.0,
+        "num_original_violations": 0,
+        "num_gadget_violations": 0,
+        "accepted_thesis": true,
+        "reduced_ok": true,
+        "unary_ok": true,
+        "encoding_ok": true,
+        "full_unsat_rate": 0.0,
+        "hamming_to_x_true": 0
+      }
+    }
+  },
+  "legacy_eval": {
+    "best_energy": 0.0,
+    "found_verified": false,
+    "best_verified_energy": null,
+    "best_verified_hamming": null,
+    "accepted_rate": 0.0,
+    "reduced_pass_rate": 0.0,
+    "mean_unsat_rate": 0.7826666666666668,
+    "mean_chain_break_fraction": 0.0
+  },
+  "winner": {
+    "candidate_id": "steepest_best",
+    "stage": "steepest",
+    "feasible": true,
+    "num_original_violations": 0,
+    "num_gadget_violations": 0,
+    "logical_energy": 0.0,
+    "chain_break_fraction": null,
+    "num_occurrences": 1,
+    "accepted_thesis": true,
+    "reduced_ok": true,
+    "unary_ok": true,
+    "encoding_ok": true,
+    "full_unsat_rate": 0.0,
+    "reason": "accepted",
+    "hamming_to_x_true": 0,
+    "assignment": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "variable_ids": [
+      0,
+      3,
+      1,
+      2
+    ]
+  }
+}

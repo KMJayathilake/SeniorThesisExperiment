@@ -1,0 +1,7 @@
+{
+  "rows": 5,
+  "mean_delta_accept_vs_direct": 0.0088,
+  "mean_delta_reduced_vs_direct": 0.013600000000000001,
+  "mean_delta_unsat_vs_direct": -0.059914285714285684,
+  "mean_delta_N_total_vs_direct": -1.0
+}

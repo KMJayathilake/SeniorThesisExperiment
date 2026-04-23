@@ -1,0 +1,9 @@
+{
+  "sample_count": 5,
+  "mean_delta_accepted_rate_qpu_minus_sa": -1.0,
+  "mean_delta_reduced_rate_qpu_minus_sa": -0.9996,
+  "mean_delta_unsat_qpu_minus_sa": 0.4201047619047619,
+  "median_delta_hamming_qpu_minus_sa": NaN,
+  "qpu_beats_sa_on_acceptance_count": 0,
+  "qpu_beats_sa_on_unsat_count": 0
+}

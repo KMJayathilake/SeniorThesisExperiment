@@ -1,0 +1,135 @@
+{
+  "run_id": "sweep_bp_calibration-s0-84f5224070",
+  "config_hash": "84f5224070253c528fc75945dadf736e6e77d4c839ee411697879a62475621b3",
+  "timestamp_utc": "2026-04-06T12:24:14.029429+00:00",
+  "environment": {
+    "python_version": "3.12.7",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "git_commit": null
+  },
+  "config": {
+    "experiment_name": "sweep_bp_calibration",
+    "seeds": [
+      0
+    ],
+    "instance": {
+      "source": "synthetic",
+      "n_bits": 1536,
+      "n_rows": 500,
+      "row_weight_min": 2,
+      "row_weight_max": 5,
+      "noise_e": 0.03,
+      "generator_family": "sparse_affine_gf2",
+      "coeff_method": "exact_pmf",
+      "generator_version": "runner-v1"
+    },
+    "bp": {
+      "max_iters": 100,
+      "damping_alpha": 0.6,
+      "tau": 0.25,
+      "stop_epsilon": 0.0001,
+      "target_unsat_rate": null
+    },
+    "qubo": {
+      "lambda_check": 8.0,
+      "mu_xor": 12.0,
+      "mu_enc": 12.0,
+      "gamma_bias": 0.25,
+      "llr_clip": 6.0
+    },
+    "solver": {
+      "names": [
+        "simulated_annealing"
+      ],
+      "exhaustive_max_vars": 22,
+      "sa_reads": 1,
+      "sa_sweeps": 10
+    },
+    "output": {
+      "save_instance_json": false,
+      "save_full_llrs": false,
+      "csv_path": "experiments/results/csv/sweep_bp_calibration.csv",
+      "json_dir": "experiments/results/json/sweep_bp_calibration/"
+    }
+  },
+  "instance_summary": {
+    "source": "synthetic",
+    "seed": 0,
+    "n_bits": 1536,
+    "n_rows": 500,
+    "noise_e": 0.03,
+    "row_weight_mean": 3.406,
+    "row_weight_histogram": {
+      "2": 148,
+      "4": 119,
+      "3": 117,
+      "5": 116
+    },
+    "metadata": {
+      "probe_family": "sparse_affine_gf2",
+      "generator_version": "runner-v1",
+      "tags": {
+        "synthetic_frontend": "true",
+        "coeff_method": "exact_pmf",
+        "row_count": "500"
+      }
+    }
+  },
+  "bp_summary": {
+    "bp_fraction_fixed": 0.6282552083333334,
+    "bp_fraction_residual": 0.3717447916666667,
+    "bp_fixed_bit_accuracy": 0.5979274611398964,
+    "bp_hamming_to_x_true": 697,
+    "bp_hamming_rate": 0.4537760416666667,
+    "bp_unsat_rate": 0.152,
+    "bp_mean_abs_llr": 0.33173140866085016
+  },
+  "residual_summary": {
+    "r": 571,
+    "m_prime": 230,
+    "n_unary_fixes": 119,
+    "n_dropped_rows": 270,
+    "n_retained_rows": 230,
+    "avg_residual_weight": 2.3173913043478263,
+    "residual_weight_histogram": {
+      "2": 171,
+      "5": 2,
+      "3": 47,
+      "4": 10
+    }
+  },
+  "qubo_summary": {
+    "chain_ancilla": 73,
+    "product_ancilla": 73,
+    "encoding_ancilla": 0,
+    "qubo_N_total": 717,
+    "qubo_density": 0.0026024013775585737,
+    "lambda_check": 8.0,
+    "mu_xor": 12.0,
+    "mu_enc": 12.0,
+    "gamma_bias": 0.25,
+    "llr_clip": 6.0
+  },
+  "solver_results": [
+    {
+      "solver_name": "simulated_annealing",
+      "solve_time_sec": 0.003982700000051409,
+      "method_used": "simulated",
+      "method_requested": "simulated",
+      "exhaustive_allowed": false,
+      "exhaustive_max_vars": 22,
+      "selection_reason": "requested simulated annealing baseline",
+      "best_energy": 7764.896953044854,
+      "verification": {
+        "accepted": false,
+        "reduced_ok": false,
+        "unary_ok": false,
+        "encoding_ok": false,
+        "reason": "failed residual XOR verification",
+        "full_unsat_count": 187,
+        "full_unsat_rate": 0.374,
+        "hamming_to_x_true": 657
+      }
+    }
+  ]
+}

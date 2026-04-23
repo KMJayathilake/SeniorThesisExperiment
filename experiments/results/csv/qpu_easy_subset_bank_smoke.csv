@@ -1,0 +1,3 @@
+bank_id,instance_source_type,family_id,seed,r,m_prime,avg_residual_weight,qubo_Achain,qubo_Axor,qubo_Aenc,qubo_N_total,sa_accepted_rate,sa_reduced_pass_rate,sa_mean_unsat_rate,sa_median_hamming
+a2_practical_default_large-seed17389297,oracle_residual_generator,a2_practical_default_large,17389297,14,12,2.5,6,6,4,30,1.0,1.0,0.0,0.0
+a2_practical_default_large-seed735778920,oracle_residual_generator,a2_practical_default_large,735778920,14,14,2.4285714285714284,6,6,4,30,1.0,1.0,0.0,0.0

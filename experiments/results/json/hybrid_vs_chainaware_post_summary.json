@@ -1,0 +1,60 @@
+{
+  "rows": [
+    {
+      "mode": "hybrid",
+      "bank_count": 5,
+      "mean_accepted": 1.0,
+      "mean_reduced_pass": 1.0,
+      "mean_full_unsat": 0.0,
+      "mean_hamming": 3.2,
+      "mean_runtime_sec_per_bank": 3.793890359997749,
+      "mean_submissions_per_bank": 1.0,
+      "post_accept_rate": 1.0,
+      "post_found_verified_rate": 1.0
+    },
+    {
+      "mode": "chain_aware_c1_post",
+      "bank_count": 5,
+      "mean_accepted": 0.0008,
+      "mean_reduced_pass": 0.0028,
+      "mean_full_unsat": 0.39394285714285726,
+      "mean_hamming": 8.0,
+      "mean_runtime_sec_per_bank": 0.688741180015495,
+      "mean_submissions_per_bank": 4.0,
+      "post_accept_rate": 0.2,
+      "post_found_verified_rate": 0.2
+    },
+    {
+      "mode": "chain_aware_c2_post",
+      "bank_count": 5,
+      "mean_accepted": 0.009600000000000001,
+      "mean_reduced_pass": 0.010400000000000001,
+      "mean_full_unsat": 0.3804238095238096,
+      "mean_hamming": 3.8,
+      "mean_runtime_sec_per_bank": 1.1875281599874143,
+      "mean_submissions_per_bank": 8.0,
+      "post_accept_rate": 1.0,
+      "post_found_verified_rate": 1.0
+    },
+    {
+      "mode": "chain_aware_greedy_post",
+      "bank_count": 5,
+      "mean_accepted": 0.0016,
+      "mean_reduced_pass": 0.002,
+      "mean_full_unsat": 0.4109999999999999,
+      "mean_hamming": 6.0,
+      "mean_runtime_sec_per_bank": 0.5374403399997391,
+      "mean_submissions_per_bank": 4.0,
+      "post_accept_rate": 0.4,
+      "post_found_verified_rate": 0.4
+    }
+  ],
+  "compared_bank_ids": [
+    "a2_practical_default_large-seed1680255529",
+    "a2_practical_default_large-seed17389297",
+    "a2_practical_default_large-seed406573151",
+    "a2_practical_default_large-seed708387027",
+    "a2_practical_default_large-seed735778920"
+  ],
+  "bank_count": 5
+}

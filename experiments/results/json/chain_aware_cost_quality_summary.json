@@ -1,0 +1,86 @@
+{
+  "modes": [
+    {
+      "mode": "direct_qpu",
+      "branch_depth": null,
+      "chain_aware_mode": null,
+      "bank_count": 5,
+      "mean_accepted": 0.0,
+      "mean_reduced_pass": 0.0002,
+      "mean_full_unsat": 0.4419880952380952,
+      "mean_hamming": null,
+      "mean_qpu_submissions": 2.0,
+      "mean_qpu_runtime_sec": 0.20101502000470636,
+      "total_qpu_submissions": 10,
+      "total_qpu_runtime_sec": 1.0050751000235318,
+      "composite_verified_quality": -0.4417880952380952,
+      "quality_per_submission_proxy": -0.2208940476190476,
+      "quality_per_second_proxy": -2.1977864899237463
+    },
+    {
+      "mode": "chain_aware_c1",
+      "branch_depth": 1,
+      "chain_aware_mode": null,
+      "bank_count": 5,
+      "mean_accepted": 0.0088,
+      "mean_reduced_pass": 0.014000000000000002,
+      "mean_full_unsat": 0.3601904761904763,
+      "mean_hamming": 4.5,
+      "mean_qpu_submissions": 4.0,
+      "mean_qpu_runtime_sec": 0.42692283998476344,
+      "total_qpu_submissions": 20,
+      "total_qpu_runtime_sec": 2.134614199923817,
+      "composite_verified_quality": -0.3373904761904763,
+      "quality_per_submission_proxy": -0.08434761904761907,
+      "quality_per_second_proxy": -0.7902844368844673
+    },
+    {
+      "mode": "chain_aware_c2",
+      "branch_depth": 2,
+      "chain_aware_mode": null,
+      "bank_count": 5,
+      "mean_accepted": 0.004,
+      "mean_reduced_pass": 0.005600000000000001,
+      "mean_full_unsat": 0.4141761904761907,
+      "mean_hamming": 3.0,
+      "mean_qpu_submissions": 8.0,
+      "mean_qpu_runtime_sec": 1.0265706199919804,
+      "total_qpu_submissions": 40,
+      "total_qpu_runtime_sec": 5.1328530999599025,
+      "composite_verified_quality": -0.4045761904761907,
+      "quality_per_submission_proxy": -0.05057202380952384,
+      "quality_per_second_proxy": -0.3941045872512417
+    },
+    {
+      "mode": "chain_aware_greedy",
+      "branch_depth": 2,
+      "chain_aware_mode": "greedy_score_top_k",
+      "bank_count": 5,
+      "mean_accepted": 0.0004,
+      "mean_reduced_pass": 0.023200000000000002,
+      "mean_full_unsat": 0.34594761904761917,
+      "mean_hamming": 3.0,
+      "mean_qpu_submissions": 4.0,
+      "mean_qpu_runtime_sec": 0.5686253599997144,
+      "total_qpu_submissions": 20,
+      "total_qpu_runtime_sec": 2.843126799998572,
+      "composite_verified_quality": -0.32234761904761916,
+      "quality_per_submission_proxy": -0.08058690476190479,
+      "quality_per_second_proxy": -0.5668892767072173
+    }
+  ],
+  "composite_quality_definition": "composite_verified_quality = mean_accepted + mean_reduced_pass - mean_full_unsat (higher is better; same definition for every mode for fair comparison).",
+  "proxy_definitions": {
+    "quality_per_submission_proxy": "composite_verified_quality / mean_qpu_submissions_per_bank",
+    "quality_per_second_proxy": "composite_verified_quality / mean_qpu_runtime_sec_per_bank"
+  },
+  "align_bank_ids": true,
+  "compared_bank_ids": [
+    "a2_practical_default_large-seed1680255529",
+    "a2_practical_default_large-seed17389297",
+    "a2_practical_default_large-seed406573151",
+    "a2_practical_default_large-seed708387027",
+    "a2_practical_default_large-seed735778920"
+  ],
+  "note": "Direct QPU mean_qpu_submissions is reads-weighted average submissions per bank across chain settings in the CSV. Compare greedy primarily vs chain_aware_c1 and chain_aware_c2, not only vs direct_qpu."
+}

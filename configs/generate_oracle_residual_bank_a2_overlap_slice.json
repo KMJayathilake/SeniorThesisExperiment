@@ -1,0 +1,49 @@
+{
+  "base_seed": 11223,
+  "llr_magnitude": 2.0,
+  "qubo_probe": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "families": [
+    {
+      "id": "a2_overlap_slice",
+      "candidate_count": 220,
+      "residual_bits_min": 10,
+      "residual_bits_max": 18,
+      "rows_min": 8,
+      "rows_max": 18,
+      "weight_choices": [2, 3],
+      "weight_probs": [0.4, 0.6],
+      "unary_fraction": 0.1,
+      "full_triple_count": 3,
+      "allow_all_bit_planes": true
+    }
+  ],
+  "freeze_filter": {
+    "max_r": 18,
+    "max_m_prime": 18,
+    "max_avg_residual_weight": 2.8,
+    "max_weight3plus_rows": 12
+  },
+  "oracle_gate": {
+    "min_qubo_n_total": 20,
+    "max_qubo_n_total": 22
+  },
+  "selection": {
+    "keep_top_k": 2,
+    "target_qubo_n_total": 21
+  },
+  "output": {
+    "bank_dir": "experiments/frozen_banks_oracle_residual_a2_overlap_slice",
+    "summary_csv": "experiments/results/csv/oracle_residual_bank_a2_overlap_slice_summary.csv",
+    "rejected_csv": "experiments/results/csv/oracle_residual_bank_a2_overlap_slice_rejected.csv",
+    "summary_json": "experiments/results/json/oracle_residual_bank_a2_overlap_slice_summary.json"
+  }
+}
+

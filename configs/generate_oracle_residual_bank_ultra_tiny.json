@@ -1,0 +1,59 @@
+{
+  "base_seed": 12345,
+  "llr_magnitude": 2.0,
+  "qubo_probe": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "families": [
+    {
+      "id": "a1_easy",
+      "candidate_count": 60,
+      "residual_bits_min": 4,
+      "residual_bits_max": 8,
+      "rows_min": 3,
+      "rows_max": 8,
+      "weight_choices": [2],
+      "unary_fraction": 0.35,
+      "full_triple_count": 0,
+      "allow_all_bit_planes": false
+    },
+    {
+      "id": "a1_mixed",
+      "candidate_count": 40,
+      "residual_bits_min": 5,
+      "residual_bits_max": 8,
+      "rows_min": 4,
+      "rows_max": 8,
+      "weight_choices": [2, 3],
+      "weight_probs": [0.75, 0.25],
+      "unary_fraction": 0.25,
+      "full_triple_count": 1,
+      "allow_all_bit_planes": true
+    }
+  ],
+  "freeze_filter": {
+    "max_r": 8,
+    "max_m_prime": 8,
+    "max_avg_residual_weight": 2.4,
+    "max_weight3plus_rows": 2
+  },
+  "oracle_gate": {
+    "max_qubo_n_total": 20
+  },
+  "selection": {
+    "keep_top_k": 30
+  },
+  "output": {
+    "bank_dir": "experiments/frozen_banks_oracle_residual_ultra_tiny",
+    "summary_csv": "experiments/results/csv/oracle_residual_bank_ultra_tiny_summary.csv",
+    "rejected_csv": "experiments/results/csv/oracle_residual_bank_ultra_tiny_rejected.csv",
+    "summary_json": "experiments/results/json/oracle_residual_bank_ultra_tiny_summary.json"
+  }
+}
+

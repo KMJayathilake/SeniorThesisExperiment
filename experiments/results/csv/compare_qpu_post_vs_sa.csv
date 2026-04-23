@@ -1,0 +1,10 @@
+bank_id,qpu_post_any_feasible,qpu_post_mean_feasible_rate,qpu_post_best_feasible_rate,qpu_post_best_energy,qpu_post_mean_runtime_ms,qpu_row_count,sa_accepted_rate,sa_reduced_pass_rate,sa_full_unsat_rate,sa_median_hamming,sa_mean_runtime_sec,delta_mean_feasible_rate_qpu_post_minus_sa_accept,delta_any_feasible_qpu_post_minus_sa_accept,qpu_post_matches_sa_accept_all,qpu_post_has_any_feasible
+a2_practical_default_large-seed1064393483,True,0.3333333333333333,True,0.0,591.872166657898,3,1.0,1.0,0.0,0.0,15.029555399989476,-0.6666666666666667,0,False,True
+a2_practical_default_large-seed1151045968,False,0.0,False,12.0,546.1483666537484,3,1.0,1.0,0.0,1.0,15.010826599987922,-1.0,-1,False,False
+a2_practical_default_large-seed1413357824,True,1.0,True,0.0,591.8693000470133,3,1.0,1.0,0.0,15.0,13.167703400016762,0.0,0,True,True
+a2_practical_default_large-seed17389297,True,0.6666666666666666,True,0.0,414.5424999878742,3,1.0,1.0,0.0,0.0,39.82338080002228,-0.33333333333333337,0,False,True
+a2_practical_default_large-seed1797679707,True,1.0,True,0.0,588.8845333150433,3,1.0,1.0,0.0,9.0,48.08060509999632,0.0,0,True,True
+a2_practical_default_large-seed2059844091,True,0.3333333333333333,True,0.0,545.7993333402555,3,1.0,1.0,0.0,5.0,37.41342659998918,-0.6666666666666667,0,False,True
+a2_practical_default_large-seed2099914584,False,0.0,False,12.0,498.93343333193724,3,1.0,1.0,0.0,6.0,40.0932208999875,-1.0,-1,False,False
+a2_practical_default_large-seed406573151,True,0.6666666666666666,True,0.0,477.36206667226116,3,1.0,1.0,0.0,1.0,38.240750600001775,-0.33333333333333337,0,False,True
+a2_practical_default_large-seed735778920,True,0.6666666666666666,True,0.0,487.12666669356014,3,1.0,1.0,0.0,0.0,45.05026650000946,-0.33333333333333337,0,False,True

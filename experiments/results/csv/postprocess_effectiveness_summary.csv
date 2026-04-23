@@ -1,0 +1,3 @@
+dataset,rows,legacy_verified_rows,legacy_verified_rate,post_winner_feasible_rows,post_winner_feasible_rate,rows_with_any_post_feasible,rows_improved_vs_legacy,raw_feasible_mean_per_row,raw_feasible_rows_any,steepest_feasible_mean_per_row,steepest_feasible_rows_any,mqc_feasible_mean_per_row,mqc_feasible_rows_any,rmqc_feasible_mean_per_row,rmqc_feasible_rows_any
+pilot,27,2,0.07407407407407407,12,0.4444444444444444,12,10,0.0,0,0.37037037037037035,10,0.4444444444444444,12,0.0,0
+branch_smoke,8,0,0.0,3,0.375,3,3,0.0,0,0.375,3,0.375,3,0.0,0

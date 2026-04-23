@@ -1,0 +1,42 @@
+{
+  "experiment_name": "sweep_qubo_penalty",
+  "seeds": [0, 1, 2],
+  "instance": {
+    "source": "synthetic",
+    "n_bits": 1536,
+    "n_rows": 72,
+    "row_weight_min": 2,
+    "row_weight_max": 5,
+    "noise_e": [0.03],
+    "generator_family": "sparse_affine_gf2",
+    "coeff_method": "exact_pmf",
+    "generator_version": "runner-v1"
+  },
+  "bp": {
+    "max_iters": [50],
+    "damping_alpha": [0.6],
+    "tau": [2.0],
+    "stop_epsilon": 0.0001,
+    "target_unsat_rate": null
+  },
+  "qubo": {
+    "lambda_check": [4.0, 8.0, 12.0],
+    "mu_xor": [8.0, 16.0, 24.0],
+    "mu_enc": [6.0, 12.0, 18.0],
+    "gamma_bias": [0.1, 0.25, 0.5],
+    "llr_clip": 6.0
+  },
+  "solver": {
+    "names": ["simulated_annealing"],
+    "exhaustive_max_vars": 22,
+    "sa_reads": 30,
+    "sa_sweeps": 180
+  },
+  "output": {
+    "save_instance_json": false,
+    "save_full_llrs": false,
+    "csv_path": "experiments/results/csv/sweep_qubo_penalty.csv",
+    "json_dir": "experiments/results/json/sweep_qubo_penalty/"
+  }
+}
+

@@ -1,0 +1,2 @@
+accepted_rate,reduced_verify_pass_rate,mean_full_syndrome_unsat_rate,mean_runtime_sec,median_hamming_to_x_true,median_r,median_m_prime,median_avg_residual_weight,median_Achain,median_Axor,median_Aenc,median_N_total,sample_count,unique_bank_count
+0.7083333333333334,0.8125,0.01327881847183317,34.0866559062512,5.0,16.5,14.0,2.533333333333333,8.0,8.0,4.0,38.0,48,48

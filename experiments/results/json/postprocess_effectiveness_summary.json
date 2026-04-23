@@ -1,0 +1,45 @@
+{
+  "datasets": [
+    {
+      "dataset": "pilot",
+      "rows": 27,
+      "legacy_verified_rows": 2,
+      "legacy_verified_rate": 0.07407407407407407,
+      "post_winner_feasible_rows": 12,
+      "post_winner_feasible_rate": 0.4444444444444444,
+      "rows_with_any_post_feasible": 12,
+      "rows_improved_vs_legacy": 10,
+      "raw_feasible_mean_per_row": 0.0,
+      "raw_feasible_rows_any": 0,
+      "steepest_feasible_mean_per_row": 0.37037037037037035,
+      "steepest_feasible_rows_any": 10,
+      "mqc_feasible_mean_per_row": 0.4444444444444444,
+      "mqc_feasible_rows_any": 12,
+      "rmqc_feasible_mean_per_row": 0.0,
+      "rmqc_feasible_rows_any": 0
+    },
+    {
+      "dataset": "branch_smoke",
+      "rows": 8,
+      "legacy_verified_rows": 0,
+      "legacy_verified_rate": 0.0,
+      "post_winner_feasible_rows": 3,
+      "post_winner_feasible_rate": 0.375,
+      "rows_with_any_post_feasible": 3,
+      "rows_improved_vs_legacy": 3,
+      "raw_feasible_mean_per_row": 0.0,
+      "raw_feasible_rows_any": 0,
+      "steepest_feasible_mean_per_row": 0.375,
+      "steepest_feasible_rows_any": 3,
+      "mqc_feasible_mean_per_row": 0.375,
+      "mqc_feasible_rows_any": 3,
+      "rmqc_feasible_mean_per_row": 0.0,
+      "rmqc_feasible_rows_any": 0
+    }
+  ],
+  "notes": [
+    "legacy_verified_rows uses qpu_found_verified",
+    "post_winner_feasible_rows uses post_winner_feasible",
+    "rows_with_any_post_feasible uses post_feasible_count > 0"
+  ]
+}

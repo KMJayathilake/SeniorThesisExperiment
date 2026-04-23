@@ -1,0 +1,2 @@
+noise_e,bp_alpha,bp_tau,median_r,median_m_prime,median_solve_time_sec,mean_bp_fraction_fixed,mean_bp_unsat_rate
+0.03,0.6,2.0,1536.0,96.0,47.80428790000042,0.0,0.2569444444444444

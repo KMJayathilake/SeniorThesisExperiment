@@ -1,0 +1,27 @@
+{
+  "experiment_name": "sweep_qubo_penalty_frozen_tier_a2_head2head_b",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_near_oracle_stability",
+  "oracle_gate": {
+    "max_qubo_n_total": 40
+  },
+  "qubo_grid": {
+    "lambda_check": [12.0],
+    "mu_xor": [24.0],
+    "mu_enc": [12.0],
+    "gamma_bias": [0.0],
+    "llr_clip": 6.0
+  },
+  "solver": {
+    "names": ["simulated_annealing"],
+    "exhaustive_max_vars": 22,
+    "sa_reads": 120,
+    "sa_sweeps": 1200
+  },
+  "output": {
+    "csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_head2head_b.csv",
+    "json_dir": "experiments/results/json/sweep_qubo_penalty_frozen_tier_a2_head2head_b/",
+    "oracle_rejected_csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_head2head_b_rejected.csv",
+    "solver_skipped_csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_head2head_b_solver_skipped.csv"
+  }
+}
+

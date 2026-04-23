@@ -1,0 +1,26 @@
+{
+  "rows": 36,
+  "unique_bank_count": 9,
+  "per_chain_rows": 4,
+  "per_bin_rows": 3,
+  "per_bank_rows": 9,
+  "chain_break_fraction": {
+    "mean": 0.14469502438628182,
+    "median": 0.14378289473684205,
+    "min": 0.0596747967479674,
+    "max": 0.2693333333333333
+  },
+  "best_chain_setting": {
+    "chain_strength": 2.0,
+    "auto_scale": true,
+    "num_spin_reversal_transforms": 0,
+    "mean_chain_break_fraction": 0.16026206041300173,
+    "median_chain_break_fraction": 0.1953333333333333,
+    "accepted_rate": 0.0007407407407407333,
+    "reduced_pass_rate": 0.0007407407407407333,
+    "mean_full_unsat_rate": 0.47505318138651464,
+    "median_best_verified_hamming": 16.0,
+    "sample_count": 9,
+    "unique_bank_count": 9
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+  "bank_summary_csv": "experiments/results/csv/oracle_residual_bank_a2_practical_default_large_summary.csv",
+  "local_baseline_csv": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_practical_default_large.csv",
+  "keep_count": 2,
+  "output": {
+    "subset_csv": "experiments/results/csv/qpu_easy_subset_bank_smoke.csv",
+    "subset_json": "experiments/results/json/qpu_easy_subset_bank_smoke.json"
+  }
+}
+

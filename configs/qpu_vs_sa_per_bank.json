@@ -1,0 +1,7 @@
+{
+  "qpu_csv": "experiments/results/csv/qpu_pilot_results_tuning.csv",
+  "sa_csv": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_practical_default_large.csv",
+  "out_csv": "experiments/results/csv/qpu_vs_sa_per_bank.csv",
+  "out_json": "experiments/results/json/qpu_vs_sa_per_bank_summary.json"
+}
+

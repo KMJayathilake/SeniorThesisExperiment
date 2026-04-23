@@ -1,0 +1,10 @@
+{
+  "direct_qpu_csv": "experiments/results/csv/qpu_pilot_results_easy_subset_replay.csv",
+  "chainaware_c1_per_bank_csv": "experiments/results/csv/chain_aware_branch_results_per_bank.csv",
+  "chainaware_c2_per_bank_csv": "experiments/results/csv/chain_aware_c2_branch_results_per_bank.csv",
+  "chainaware_greedy_per_bank_csv": "experiments/results/csv/chain_aware_greedy_branch_results_per_bank.csv",
+  "greedy_chain_aware_mode": "greedy_score_top_k",
+  "out_csv": "experiments/results/csv/chain_aware_cost_quality_summary.csv",
+  "out_json": "experiments/results/json/chain_aware_cost_quality_summary.json",
+  "out_md": "docs/CHAIN_AWARE_COST_QUALITY.md"
+}

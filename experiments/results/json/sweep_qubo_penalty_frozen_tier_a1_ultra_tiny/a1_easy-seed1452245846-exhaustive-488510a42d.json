@@ -1,0 +1,27 @@
+{
+  "run_id": "a1_easy-seed1452245846-exhaustive-488510a42d",
+  "bank_id": "a1_easy-seed1452245846",
+  "instance_source_type": "oracle_residual_generator",
+  "qubo_params": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.1,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "exhaustive",
+  "solve_time_sec": 0.0032173999934457242,
+  "best_energy": 0.0,
+  "verification": {
+    "accepted": true,
+    "reason": "accepted",
+    "reduced_ok": true,
+    "unary_ok": true,
+    "encoding_ok": true,
+    "full_unsat_count": 0,
+    "full_unsat_rate": 0.0,
+    "hamming_to_x_true": 0
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "balanced-seed1-simulated_annealing-a51950148d",
+  "bank_id": "balanced-seed1",
+  "qubo_params": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 18.0,
+    "mu_encoding": 18.0,
+    "bias_gamma": 0.1,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 1.274556799999118,
+  "best_energy": 180781.3071690831,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": false,
+    "encoding_ok": false,
+    "full_unsat_count": 808,
+    "full_unsat_rate": 0.404,
+    "hamming_to_x_true": 623
+  }
+}

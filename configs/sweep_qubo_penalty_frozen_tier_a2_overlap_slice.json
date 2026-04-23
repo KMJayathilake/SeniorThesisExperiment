@@ -1,0 +1,28 @@
+{
+  "experiment_name": "sweep_qubo_penalty_frozen_tier_a2_overlap_slice",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_overlap_slice",
+  "oracle_gate": {
+    "min_qubo_n_total": 20,
+    "max_qubo_n_total": 22
+  },
+  "qubo_grid": {
+    "lambda_check": [8.0, 12.0],
+    "mu_xor": [12.0, 24.0],
+    "mu_enc": [12.0],
+    "gamma_bias": [0.0, 0.1],
+    "llr_clip": 6.0
+  },
+  "solver": {
+    "names": ["exhaustive", "simulated_annealing"],
+    "exhaustive_max_vars": 22,
+    "sa_reads": 100,
+    "sa_sweeps": 1000
+  },
+  "output": {
+    "csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_overlap_slice.csv",
+    "json_dir": "experiments/results/json/sweep_qubo_penalty_frozen_tier_a2_overlap_slice/",
+    "oracle_rejected_csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_overlap_slice_rejected.csv",
+    "solver_skipped_csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_overlap_slice_solver_skipped.csv"
+  }
+}
+

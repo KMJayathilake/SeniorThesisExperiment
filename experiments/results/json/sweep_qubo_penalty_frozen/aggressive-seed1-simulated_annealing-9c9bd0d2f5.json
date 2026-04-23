@@ -1,0 +1,26 @@
+{
+  "run_id": "aggressive-seed1-simulated_annealing-9c9bd0d2f5",
+  "bank_id": "aggressive-seed1",
+  "qubo_params": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 16.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.5,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 3.6092684000032023,
+  "best_energy": 19928.821967543365,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": false,
+    "encoding_ok": false,
+    "full_unsat_count": 640,
+    "full_unsat_rate": 0.32,
+    "hamming_to_x_true": 559
+  }
+}

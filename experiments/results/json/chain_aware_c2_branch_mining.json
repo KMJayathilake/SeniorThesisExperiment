@@ -1,0 +1,38 @@
+{
+  "rows_total": 40,
+  "rows_ok": 40,
+  "winner_rows": 5,
+  "unique_banks": 5,
+  "winner_branch_pair_counts": [
+    {
+      "branch_value": 1,
+      "branch_value_2": 1,
+      "winner_count": 2
+    },
+    {
+      "branch_value": 0,
+      "branch_value_2": 0,
+      "winner_count": 1
+    },
+    {
+      "branch_value": 0,
+      "branch_value_2": 1,
+      "winner_count": 1
+    },
+    {
+      "branch_value": 1,
+      "branch_value_2": 0,
+      "winner_count": 1
+    }
+  ],
+  "mean_subproblem_N_total_winners": 29.4,
+  "mean_subproblem_N_total_nonwinners": 29.4,
+  "mean_subproblem_Achain_winners": 6.0,
+  "mean_subproblem_Achain_nonwinners": 6.0,
+  "mean_subproblem_Axor_winners": 6.0,
+  "mean_subproblem_Axor_nonwinners": 6.0,
+  "mean_subproblem_Aenc_winners": 4.0,
+  "mean_subproblem_Aenc_nonwinners": 4.0,
+  "mean_unsat_winners": 0.4141761904761907,
+  "mean_unsat_nonwinners": 0.4036319727891157
+}

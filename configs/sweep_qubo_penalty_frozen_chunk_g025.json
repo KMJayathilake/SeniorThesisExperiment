@@ -1,0 +1,22 @@
+{
+  "experiment_name": "sweep_qubo_penalty_frozen_chunk_g025",
+  "bank_dir": "experiments/frozen_banks",
+  "qubo_grid": {
+    "lambda_check": [4.0, 8.0, 12.0],
+    "mu_xor": [8.0, 16.0, 24.0],
+    "mu_enc": [8.0, 12.0, 18.0],
+    "gamma_bias": [0.25],
+    "llr_clip": 6.0
+  },
+  "solver": {
+    "names": ["simulated_annealing"],
+    "exhaustive_max_vars": 22,
+    "sa_reads": 30,
+    "sa_sweeps": 180
+  },
+  "output": {
+    "csv_path": "experiments/results/csv/sweep_qubo_penalty_frozen_chunk_g025.csv",
+    "json_dir": "experiments/results/json/sweep_qubo_penalty_frozen_chunk_g025/"
+  }
+}
+

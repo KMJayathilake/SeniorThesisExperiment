@@ -1,0 +1,26 @@
+{
+  "run_id": "tiny_aggressive-seed4-simulated_annealing-5099c72bd5",
+  "bank_id": "tiny_aggressive-seed4",
+  "qubo_params": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 18.0,
+    "mu_encoding": 18.0,
+    "bias_gamma": 0.1,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 2.5081061999953818,
+  "best_energy": 4371.325650850811,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": false,
+    "encoding_ok": false,
+    "full_unsat_count": 157,
+    "full_unsat_rate": 0.314,
+    "hamming_to_x_true": 683
+  }
+}

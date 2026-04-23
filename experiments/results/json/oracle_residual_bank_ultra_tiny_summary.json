@@ -1,0 +1,15 @@
+{
+  "instance_source_type": "oracle_residual_generator",
+  "base_seed": 12345,
+  "families": [
+    "a1_easy",
+    "a1_mixed"
+  ],
+  "funnel": {
+    "candidates_generated": 100,
+    "rejected_prebuild": 5,
+    "rejected_postbuild": 0,
+    "rejected_selection": 65,
+    "kept": 30
+  }
+}

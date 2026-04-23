@@ -1,0 +1,15 @@
+{
+  "branch_depth": 2,
+  "sample_count": 2,
+  "mean_chainaware_accept": 0.03333333333333333,
+  "mean_chainaware_reduced": 0.06666666666666667,
+  "mean_chainaware_unsat": 0.33011363636363644,
+  "mean_qpu_submissions_per_bank": 8.0,
+  "mean_qpu_runtime_sec_per_bank": 0.9832914499856997,
+  "mean_delta_chainaware_minus_direct_accept": 0.03333333333333333,
+  "mean_delta_chainaware_minus_direct_reduced": 0.016666666666666663,
+  "mean_delta_chainaware_minus_direct_unsat": -0.008749999999999952,
+  "mean_delta_chainaware_minus_sa_accept": -0.4666666666666667,
+  "mean_delta_chainaware_minus_sa_reduced": -0.6833333333333333,
+  "mean_delta_chainaware_minus_sa_unsat": 0.29886363636363644
+}

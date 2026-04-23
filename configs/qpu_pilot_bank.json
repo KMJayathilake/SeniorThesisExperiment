@@ -1,0 +1,16 @@
+{
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+  "bank_summary_csv": "experiments/results/csv/oracle_residual_bank_a2_practical_default_large_summary.csv",
+  "local_baseline_csv": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_practical_default_large.csv",
+  "counts": {
+    "easy": 3,
+    "medium": 3,
+    "hard": 3
+  },
+  "output": {
+    "pilot_dir": "experiments/qpu/pilot_bank",
+    "pilot_csv": "experiments/results/csv/qpu_pilot_bank.csv",
+    "pilot_json": "experiments/results/json/qpu_pilot_bank.json"
+  }
+}
+

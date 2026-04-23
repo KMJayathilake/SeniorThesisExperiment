@@ -1,0 +1,9 @@
+{
+  "overlap_count": 240,
+  "acceptance_agreement_rate": 1.0,
+  "reduced_verify_agreement_rate": 1.0,
+  "both_accepted_rate": 1.0,
+  "exhaustive_only_accepted_rate": 0.0,
+  "sa_only_accepted_rate": 0.0,
+  "median_abs_hamming_gap": 0.0
+}

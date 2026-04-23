@@ -1,0 +1,4 @@
+candidate_id,stage,feasible,num_original_violations,num_gadget_violations,logical_energy,chain_break_fraction,num_occurrences,accepted_thesis,reduced_ok,unary_ok,encoding_ok,full_unsat_rate,reason,hamming_to_x_true,assignment,variable_ids
+steepest_best,steepest,True,0,0,0.0,,1,True,True,True,True,0.0,accepted,3,"[0, 0, 1, 1, 0, 0, 0, 0, 0, 0]","[3, 7, 8, 6, 5, 9, 4, 2, 0, 1]"
+raw_dedup_best,raw,False,6,0,72.0,,9,False,False,True,True,0.75,failed residual XOR verification,4,"[1, 0, 0, 0, 0, 0, 0, 1, 0, 0]","[3, 7, 8, 6, 5, 9, 4, 2, 0, 1]"
+mqc_final,mqc,False,6,0,72.0,,1,False,False,True,True,0.75,failed residual XOR verification,4,"[1, 0, 0, 0, 0, 0, 0, 1, 0, 0]","[3, 7, 8, 6, 5, 9, 4, 2, 0, 1]"

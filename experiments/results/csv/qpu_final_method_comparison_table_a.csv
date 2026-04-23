@@ -1,0 +1,7 @@
+method,accepted_rate,reduced_verify_pass_rate,full_unsat_rate,hamming,submissions_per_bank,runtime_sec_per_bank,role_in_thesis,composite_verified_quality
+direct_qpu,0.0,0.0002,0.4419880952380952,,2.0,0.2010150200047063,negative baseline,-0.4417880952380952
+chain_aware_c1_post_promoted,0.0008,0.0028,0.3939428571428572,8.0,4.0,0.688741180015495,promoted direct-QPU improvement,-0.3903428571428572
+chain_aware_greedy_post_budget,0.0016,0.002,0.4109999999999999,6.0,4.0,0.5374403399997391,budget-aware variant,-0.40739999999999993
+chain_aware_c2_post_explored,0.0096,0.0104,0.3804238095238096,3.8,8.0,1.1875281599874143,"explored, not promoted",-0.3604238095238096
+hybrid_fallback,1.0,1.0,0.0,3.2,1.0,3.793890359997749,quantum-assisted fallback,2.0
+local_sa,0.7083333333333334,0.8125,0.01327881847183317,5.583333333333333,,34.0866559062512,strongest practical baseline,1.5075545148615004

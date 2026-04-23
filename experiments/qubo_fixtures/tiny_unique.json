@@ -1,0 +1,33 @@
+{
+  "name": "tiny_unique",
+  "description": "Two residual bits with one xor check and one unary fix (unique optimum).",
+  "residual_system": {
+    "residual_index_map": [0, 1],
+    "rows": [
+      {"support": [0, 1], "rhs": 1, "probe_id": "fx1-r0"}
+    ],
+    "unary_fixes": {"0": 1},
+    "dropped_row_count": 0
+  },
+  "bp_result": {
+    "posterior_llr": [0.0, 0.0],
+    "hard_bits_override": {"0": 0, "1": 0}
+  },
+  "qubo_config": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 6.0,
+    "mu_encoding": 8.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 4.0
+  },
+  "expected": {
+    "unique_residual_assignment": [1, 0],
+    "minimum_energy": 0.0,
+    "chain_ancilla_count": 0,
+    "product_ancilla_count": 0,
+    "encoding_ancilla_count": 0
+  }
+}
+

@@ -1,0 +1,4 @@
+configs/sweep_qubo_penalty_frozen_chunk_g01.json
+configs/sweep_qubo_penalty_frozen_chunk_g025.json
+configs/sweep_qubo_penalty_frozen_chunk_g05.json
+

@@ -1,0 +1,19 @@
+{
+  "rows": 4,
+  "best_setting": {
+    "chain_strength": 2.0,
+    "auto_scale": true,
+    "num_spin_reversal_transforms": 0,
+    "accepted_rate": 0.0007407407407407333,
+    "reduced_pass_rate": 0.0007407407407407333,
+    "mean_full_unsat_rate": 0.47505318138651464,
+    "median_best_verified_hamming": 16.0,
+    "mean_chain_break_fraction": 0.16026206041300173,
+    "mean_runtime_sec": 0.16007121111033482,
+    "sample_count": 9,
+    "unique_bank_count": 9
+  },
+  "failure_counts_by_type": {},
+  "successful_rows": 36,
+  "total_rows": 36
+}

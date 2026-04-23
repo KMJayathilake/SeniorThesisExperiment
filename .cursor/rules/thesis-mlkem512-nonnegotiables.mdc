@@ -1,0 +1,18 @@
+---
+description: Non-negotiable rules for ML-KEM-512 side-channel recovery thesis pipeline
+alwaysApply: true
+---
+
+# Thesis Pipeline Non-Negotiables
+
+This repository implements a thesis pipeline for ML-KEM-512 side-channel recovery.
+
+## Non-negotiable rules
+
+- Treat residual parity checks as GF(2) XOR constraints, not integer equalities.
+- Never replace XOR constraints with naive `(sum - t)^2` penalties unless explicitly requested.
+- Preserve the fixed 3-bit offset-binary encoding: `-3->000`, `-2->001`, `-1->010`, `0->011`, `1->100`, `2->101`, `3->110`.
+- The codeword `111` is invalid and must be handled consistently.
+- BP only fixes high-confidence bits `F` and passes residual bits `J` to QUBO.
+- Any annealer output must be verified against original residual XOR constraints before acceptance.
+- When changing math-sensitive code, explain the plan first and modify the smallest safe set of files.

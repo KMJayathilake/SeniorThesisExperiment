@@ -1,0 +1,3 @@
+tier,bank_size,bank_qubo_n_min,bank_qubo_n_median,bank_qubo_n_max,rows_exhaustive,rows_sa,overlap_count,acceptance_agreement_rate,reduced_verify_agreement_rate,median_abs_hamming_gap,accepted_rate_exhaustive,accepted_rate_sa,full_unsat_rate_exhaustive,full_unsat_rate_sa
+A1_easy,30,4,5.0,6,240,240,240,1.0,1.0,0.0,1.0,1.0,0.0,0.0
+A1_mixed,12,7,9.5,11,96,96,96,1.0,1.0,0.0,1.0,1.0,0.0,0.0

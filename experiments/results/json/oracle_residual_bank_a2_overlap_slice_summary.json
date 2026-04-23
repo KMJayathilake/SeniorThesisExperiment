@@ -1,0 +1,14 @@
+{
+  "instance_source_type": "oracle_residual_generator",
+  "base_seed": 11223,
+  "families": [
+    "a2_overlap_slice"
+  ],
+  "funnel": {
+    "candidates_generated": 220,
+    "rejected_prebuild": 18,
+    "rejected_postbuild": 198,
+    "rejected_selection": 2,
+    "kept": 2
+  }
+}

@@ -1,0 +1,13 @@
+bank_id,instance_source_type,family_id,seed,r,m_prime,avg_residual_weight,qubo_Achain,qubo_Axor,qubo_Aenc,qubo_N_total
+a2_near_oracle-seed414985979,oracle_residual_generator,a2_near_oracle,414985979,16,12,2.3333333333333335,4,4,4,28
+a2_near_oracle-seed89009602,oracle_residual_generator,a2_near_oracle,89009602,15,16,2.375,6,6,4,31
+a2_near_oracle-seed71587925,oracle_residual_generator,a2_near_oracle,71587925,15,16,2.375,6,6,4,31
+a2_near_oracle-seed1846024244,oracle_residual_generator,a2_near_oracle,1846024244,15,12,2.5,6,6,4,31
+a2_near_oracle-seed884605300,oracle_residual_generator,a2_near_oracle,884605300,17,15,2.4,6,6,4,33
+a2_near_oracle-seed1090768701,oracle_residual_generator,a2_near_oracle,1090768701,15,16,2.4375,7,7,4,33
+a2_near_oracle-seed789435821,oracle_residual_generator,a2_near_oracle,789435821,16,12,2.5833333333333335,7,7,4,34
+a2_near_oracle-seed1000792924,oracle_residual_generator,a2_near_oracle,1000792924,14,13,2.6153846153846154,8,8,4,34
+a2_near_oracle-seed1213669993,oracle_residual_generator,a2_near_oracle,1213669993,17,12,2.5833333333333335,7,7,4,35
+a2_near_oracle-seed1533941858,oracle_residual_generator,a2_near_oracle,1533941858,15,14,2.5714285714285716,8,8,4,35
+a2_near_oracle-seed2082805887,oracle_residual_generator,a2_near_oracle,2082805887,21,12,2.5,6,6,4,37
+a2_near_oracle-seed1280242640,oracle_residual_generator,a2_near_oracle,1280242640,19,14,2.5,7,7,4,37

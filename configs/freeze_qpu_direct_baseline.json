@@ -1,0 +1,20 @@
+{
+  "out_markdown": "docs/QPU_DIRECT_BASELINE_CHECKPOINT.md",
+  "out_json": "experiments/results/json/qpu_direct_baseline_manifest.json",
+  "tuning_summary_json": "experiments/results/json/qpu_pilot_tuning_summary.json",
+  "chainbreak_summary_json": "experiments/results/json/qpu_chainbreak_diagnostics_summary.json",
+  "qpu_vs_sa_summary_json": "experiments/results/json/qpu_vs_sa_per_bank_summary.json",
+  "easy_replay_summary_json": "experiments/results/json/qpu_vs_sa_per_bank_easy_subset_replay_summary.json",
+  "extra_artifacts": [
+    "experiments/results/csv/qpu_pilot_results_tuning.csv",
+    "experiments/results/csv/qpu_pilot_tuning_summary.csv",
+    "experiments/results/csv/qpu_chainbreak_per_chain.csv",
+    "experiments/results/csv/qpu_chainbreak_bins.csv",
+    "experiments/results/csv/qpu_chainbreak_per_bank.csv",
+    "experiments/results/csv/qpu_vs_sa_per_bank.csv",
+    "experiments/results/csv/qpu_easy_subset_bank.csv",
+    "experiments/results/csv/qpu_pilot_results_easy_subset_replay.csv",
+    "experiments/results/csv/qpu_vs_sa_per_bank_easy_subset_replay.csv"
+  ]
+}
+

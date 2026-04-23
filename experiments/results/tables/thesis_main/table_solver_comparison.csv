@@ -1,0 +1,3 @@
+solver_name,median_runtime_sec,accepted_rate,mean_full_syndrome_unsat_rate,mean_hamming_to_x_true
+exhaustive,64.90564780000022,0.0,0.4583333333333333,776.6666666666666
+simulated_annealing,44.85593970000082,0.0,0.47222222222222215,790.0

@@ -1,0 +1,10 @@
+bank_id,instance_source_type,family_id,seed,r,m_prime,avg_residual_weight,qubo_Achain,qubo_Axor,qubo_Aenc,qubo_N_total,sa_accepted_rate,sa_reduced_pass_rate,sa_mean_unsat_rate,sa_median_hamming,sa_mean_runtime_sec,difficulty_tier
+a2_practical_default_large-seed735778920,oracle_residual_generator,a2_practical_default_large,735778920,14,14,2.4285714285714284,6,6,4,30,1.0,1.0,0.0,0.0,45.05026650000946,easy
+a2_practical_default_large-seed17389297,oracle_residual_generator,a2_practical_default_large,17389297,14,12,2.5,6,6,4,30,1.0,1.0,0.0,0.0,39.82338080002228,easy
+a2_practical_default_large-seed406573151,oracle_residual_generator,a2_practical_default_large,406573151,18,14,2.357142857142857,5,5,4,32,1.0,1.0,0.0,1.0,38.240750600001775,easy
+a2_practical_default_large-seed2099914584,oracle_residual_generator,a2_practical_default_large,2099914584,16,14,2.642857142857143,9,9,4,38,1.0,1.0,0.0,6.0,40.0932208999875,medium
+a2_practical_default_large-seed1064393483,oracle_residual_generator,a2_practical_default_large,1064393483,16,13,2.6923076923076925,9,9,4,38,1.0,1.0,0.0,0.0,15.029555399989476,medium
+a2_practical_default_large-seed1151045968,oracle_residual_generator,a2_practical_default_large,1151045968,14,18,2.555555555555556,10,10,4,38,1.0,1.0,0.0,1.0,15.010826599987922,medium
+a2_practical_default_large-seed1797679707,oracle_residual_generator,a2_practical_default_large,1797679707,25,13,2.4615384615384617,6,6,4,41,1.0,1.0,0.0,9.0,48.08060509999632,hard
+a2_practical_default_large-seed1413357824,oracle_residual_generator,a2_practical_default_large,1413357824,25,13,2.4615384615384617,6,6,4,41,1.0,1.0,0.0,15.0,13.167703400016762,hard
+a2_practical_default_large-seed2059844091,oracle_residual_generator,a2_practical_default_large,2059844091,23,15,2.466666666666667,7,7,4,41,1.0,1.0,0.0,5.0,37.41342659998918,hard

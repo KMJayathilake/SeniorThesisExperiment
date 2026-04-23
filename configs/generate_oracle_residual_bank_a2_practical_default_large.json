@@ -1,0 +1,47 @@
+{
+  "base_seed": 55001,
+  "llr_magnitude": 2.0,
+  "qubo_probe": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "families": [
+    {
+      "id": "a2_practical_default_large",
+      "candidate_count": 420,
+      "residual_bits_min": 14,
+      "residual_bits_max": 30,
+      "rows_min": 12,
+      "rows_max": 28,
+      "weight_choices": [2, 3],
+      "weight_probs": [0.35, 0.65],
+      "unary_fraction": 0.08,
+      "full_triple_count": 4,
+      "allow_all_bit_planes": true
+    }
+  ],
+  "freeze_filter": {
+    "max_r": 30,
+    "max_m_prime": 28,
+    "max_avg_residual_weight": 2.9,
+    "max_weight3plus_rows": 20
+  },
+  "oracle_gate": {
+    "max_qubo_n_total": 48
+  },
+  "selection": {
+    "keep_top_k": 48
+  },
+  "output": {
+    "bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+    "summary_csv": "experiments/results/csv/oracle_residual_bank_a2_practical_default_large_summary.csv",
+    "rejected_csv": "experiments/results/csv/oracle_residual_bank_a2_practical_default_large_rejected.csv",
+    "summary_json": "experiments/results/json/oracle_residual_bank_a2_practical_default_large_summary.json"
+  }
+}
+

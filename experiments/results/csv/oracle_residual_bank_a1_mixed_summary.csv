@@ -1,0 +1,13 @@
+bank_id,instance_source_type,family_id,seed,r,m_prime,avg_residual_weight,qubo_Achain,qubo_Axor,qubo_Aenc,qubo_N_total
+a1_mixed-seed1587216894,oracle_residual_generator,a1_mixed,1587216894,6,6,2.0,0,0,1,7
+a1_mixed-seed361664994,oracle_residual_generator,a1_mixed,361664994,6,7,2.0,0,0,1,7
+a1_mixed-seed1245038897,oracle_residual_generator,a1_mixed,1245038897,8,5,2.0,0,0,1,9
+a1_mixed-seed1847789119,oracle_residual_generator,a1_mixed,1847789119,6,8,2.125,1,1,1,9
+a1_mixed-seed1685791861,oracle_residual_generator,a1_mixed,1685791861,6,8,2.125,1,1,1,9
+a1_mixed-seed94231761,oracle_residual_generator,a1_mixed,94231761,6,5,2.2,1,1,1,9
+a1_mixed-seed2004376588,oracle_residual_generator,a1_mixed,2004376588,9,5,2.0,0,0,1,10
+a1_mixed-seed698324982,oracle_residual_generator,a1_mixed,698324982,9,9,2.0,0,0,1,10
+a1_mixed-seed1155598037,oracle_residual_generator,a1_mixed,1155598037,7,8,2.125,1,1,1,10
+a1_mixed-seed1833348188,oracle_residual_generator,a1_mixed,1833348188,7,8,2.125,1,1,1,10
+a1_mixed-seed1930800539,oracle_residual_generator,a1_mixed,1930800539,7,6,2.1666666666666665,1,1,1,10
+a1_mixed-seed806987106,oracle_residual_generator,a1_mixed,806987106,8,10,2.1,1,1,1,11

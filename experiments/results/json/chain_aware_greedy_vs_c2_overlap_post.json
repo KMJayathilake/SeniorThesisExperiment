@@ -1,0 +1,70 @@
+{
+  "summary": {
+    "banks_compared": 5,
+    "mean_greedy_kept_count": 2.0,
+    "fraction_kept_full_c2_winner": 0.6,
+    "fraction_greedy_winner_matches_c2_winner": 0.4
+  },
+  "rows": [
+    {
+      "bank_id": "a2_practical_default_large-seed17389297",
+      "c2_winning_branch_value": 0,
+      "c2_winning_branch_value_2": 0,
+      "c2_winner_tuple": "(0, 0)",
+      "greedy_kept_tuples": "[(0, 0), (0, 1)]",
+      "greedy_kept_full_c2_winner": true,
+      "greedy_winning_branch_value": 0,
+      "greedy_winning_branch_value_2": 1,
+      "greedy_winner_matches_c2_winner": false,
+      "greedy_kept_count": 2
+    },
+    {
+      "bank_id": "a2_practical_default_large-seed735778920",
+      "c2_winning_branch_value": 1,
+      "c2_winning_branch_value_2": 0,
+      "c2_winner_tuple": "(1, 0)",
+      "greedy_kept_tuples": "[(0, 0), (0, 1)]",
+      "greedy_kept_full_c2_winner": false,
+      "greedy_winning_branch_value": 0,
+      "greedy_winning_branch_value_2": 0,
+      "greedy_winner_matches_c2_winner": false,
+      "greedy_kept_count": 2
+    },
+    {
+      "bank_id": "a2_practical_default_large-seed406573151",
+      "c2_winning_branch_value": 0,
+      "c2_winning_branch_value_2": 1,
+      "c2_winner_tuple": "(0, 1)",
+      "greedy_kept_tuples": "[(0, 0), (0, 1)]",
+      "greedy_kept_full_c2_winner": true,
+      "greedy_winning_branch_value": 0,
+      "greedy_winning_branch_value_2": 1,
+      "greedy_winner_matches_c2_winner": true,
+      "greedy_kept_count": 2
+    },
+    {
+      "bank_id": "a2_practical_default_large-seed708387027",
+      "c2_winning_branch_value": 1,
+      "c2_winning_branch_value_2": 1,
+      "c2_winner_tuple": "(1, 1)",
+      "greedy_kept_tuples": "[(0, 0), (0, 1)]",
+      "greedy_kept_full_c2_winner": false,
+      "greedy_winning_branch_value": 0,
+      "greedy_winning_branch_value_2": 1,
+      "greedy_winner_matches_c2_winner": false,
+      "greedy_kept_count": 2
+    },
+    {
+      "bank_id": "a2_practical_default_large-seed1680255529",
+      "c2_winning_branch_value": 0,
+      "c2_winning_branch_value_2": 1,
+      "c2_winner_tuple": "(0, 1)",
+      "greedy_kept_tuples": "[(0, 0), (0, 1)]",
+      "greedy_kept_full_c2_winner": true,
+      "greedy_winning_branch_value": 0,
+      "greedy_winning_branch_value_2": 1,
+      "greedy_winner_matches_c2_winner": true,
+      "greedy_kept_count": 2
+    }
+  ]
+}

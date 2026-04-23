@@ -1,0 +1,54 @@
+{
+  "source_bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+  "selection": {
+    "keep_count": 2,
+    "ordering": [
+      "qubo_N_total",
+      "qubo_Achain",
+      "qubo_Axor",
+      "qubo_Aenc",
+      "r",
+      "m_prime",
+      "sa_accepted_rate(desc)",
+      "sa_reduced_pass_rate(desc)",
+      "sa_mean_unsat_rate",
+      "bank_id"
+    ]
+  },
+  "instances": [
+    {
+      "bank_id": "a2_practical_default_large-seed17389297",
+      "instance_source_type": "oracle_residual_generator",
+      "family_id": "a2_practical_default_large",
+      "seed": 17389297,
+      "r": 14,
+      "m_prime": 12,
+      "avg_residual_weight": 2.5,
+      "qubo_Achain": 6,
+      "qubo_Axor": 6,
+      "qubo_Aenc": 4,
+      "qubo_N_total": 30,
+      "sa_accepted_rate": 1.0,
+      "sa_reduced_pass_rate": 1.0,
+      "sa_mean_unsat_rate": 0.0,
+      "sa_median_hamming": 0.0
+    },
+    {
+      "bank_id": "a2_practical_default_large-seed735778920",
+      "instance_source_type": "oracle_residual_generator",
+      "family_id": "a2_practical_default_large",
+      "seed": 735778920,
+      "r": 14,
+      "m_prime": 14,
+      "avg_residual_weight": 2.4285714285714284,
+      "qubo_Achain": 6,
+      "qubo_Axor": 6,
+      "qubo_Aenc": 4,
+      "qubo_N_total": 30,
+      "sa_accepted_rate": 1.0,
+      "sa_reduced_pass_rate": 1.0,
+      "sa_mean_unsat_rate": 0.0,
+      "sa_median_hamming": 0.0
+    }
+  ]
+}

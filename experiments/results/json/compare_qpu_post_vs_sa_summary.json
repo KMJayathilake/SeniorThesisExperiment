@@ -1,0 +1,9 @@
+{
+  "sample_count": 9,
+  "qpu_post_any_feasible_bank_fraction": 0.7777777777777778,
+  "qpu_post_mean_feasible_rate_avg": 0.5185185185185186,
+  "sa_accepted_rate_avg": 1.0,
+  "mean_delta_feasible_rate_qpu_post_minus_sa_accept": -0.48148148148148145,
+  "qpu_post_beats_sa_on_mean_rate_count": 0,
+  "qpu_post_matches_or_beats_sa_on_mean_rate_count": 2
+}

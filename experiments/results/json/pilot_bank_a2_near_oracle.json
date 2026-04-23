@@ -1,0 +1,21 @@
+{
+  "instances": [
+    {
+      "bank_id": "a2_near_oracle-seed1000792924"
+    },
+    {
+      "bank_id": "a2_near_oracle-seed1090768701"
+    },
+    {
+      "bank_id": "a2_near_oracle-seed1213669993"
+    },
+    {
+      "bank_id": "a2_near_oracle-seed1280242640"
+    },
+    {
+      "bank_id": "a2_near_oracle-seed1533941858"
+    }
+  ],
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_near_oracle",
+  "count": 5
+}

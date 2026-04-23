@@ -1,0 +1,18 @@
+{
+  "instances": [
+    {
+      "bank_id": "a1_hard_small-seed1056796601"
+    },
+    {
+      "bank_id": "a1_hard_small-seed1415954760"
+    },
+    {
+      "bank_id": "a1_hard_small-seed685866970"
+    },
+    {
+      "bank_id": "a1_hard_small-seed812499524"
+    }
+  ],
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a1_hard_small",
+  "count": 4
+}

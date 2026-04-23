@@ -1,0 +1,19 @@
+{
+  "row_count": 81,
+  "run_count": 27,
+  "feasible_rows": 12,
+  "feasible_by_stage": [
+    {
+      "stage": "mqc",
+      "feasible": 8
+    },
+    {
+      "stage": "raw",
+      "feasible": 0
+    },
+    {
+      "stage": "steepest",
+      "feasible": 4
+    }
+  ]
+}

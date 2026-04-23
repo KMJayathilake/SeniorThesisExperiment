@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "method": "direct_qpu",
+      "accepted_rate": 0.0,
+      "reduced_verify_pass_rate": 0.0002,
+      "full_unsat_rate": 0.4419880952380952,
+      "hamming": null,
+      "submissions_per_bank": 2.0,
+      "runtime_sec_per_bank": 0.2010150200047063,
+      "role_in_thesis": "negative baseline",
+      "composite_verified_quality": -0.4417880952380952
+    },
+    {
+      "method": "chain_aware_c1_post_promoted",
+      "accepted_rate": 0.0008,
+      "reduced_verify_pass_rate": 0.0028,
+      "full_unsat_rate": 0.3939428571428572,
+      "hamming": 8.0,
+      "submissions_per_bank": 4.0,
+      "runtime_sec_per_bank": 0.688741180015495,
+      "role_in_thesis": "promoted direct-QPU improvement",
+      "composite_verified_quality": -0.3903428571428572
+    },
+    {
+      "method": "chain_aware_greedy_post_budget",
+      "accepted_rate": 0.0016,
+      "reduced_verify_pass_rate": 0.002,
+      "full_unsat_rate": 0.4109999999999999,
+      "hamming": 6.0,
+      "submissions_per_bank": 4.0,
+      "runtime_sec_per_bank": 0.5374403399997391,
+      "role_in_thesis": "budget-aware variant",
+      "composite_verified_quality": -0.40739999999999993
+    },
+    {
+      "method": "chain_aware_c2_post_explored",
+      "accepted_rate": 0.0096,
+      "reduced_verify_pass_rate": 0.0104,
+      "full_unsat_rate": 0.3804238095238096,
+      "hamming": 3.8,
+      "submissions_per_bank": 8.0,
+      "runtime_sec_per_bank": 1.1875281599874143,
+      "role_in_thesis": "explored, not promoted",
+      "composite_verified_quality": -0.3604238095238096
+    },
+    {
+      "method": "hybrid_fallback",
+      "accepted_rate": 1.0,
+      "reduced_verify_pass_rate": 1.0,
+      "full_unsat_rate": 0.0,
+      "hamming": 3.2,
+      "submissions_per_bank": 1.0,
+      "runtime_sec_per_bank": 3.793890359997749,
+      "role_in_thesis": "quantum-assisted fallback",
+      "composite_verified_quality": 2.0
+    },
+    {
+      "method": "local_sa",
+      "accepted_rate": 0.7083333333333334,
+      "reduced_verify_pass_rate": 0.8125,
+      "full_unsat_rate": 0.01327881847183317,
+      "hamming": 5.583333333333333,
+      "submissions_per_bank": null,
+      "runtime_sec_per_bank": 34.0866559062512,
+      "role_in_thesis": "strongest practical baseline",
+      "composite_verified_quality": 1.5075545148615004
+    }
+  ]
+}

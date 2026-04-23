@@ -1,0 +1,26 @@
+{
+  "run_id": "conservative-seed2-simulated_annealing-c4a561cc83",
+  "bank_id": "conservative-seed2",
+  "qubo_params": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 16.0,
+    "lambda_encoding": 18.0,
+    "mu_encoding": 18.0,
+    "bias_gamma": 0.1,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 47.35456069999782,
+  "best_energy": 200709.37970762636,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": false,
+    "encoding_ok": false,
+    "full_unsat_count": 861,
+    "full_unsat_rate": 0.4305,
+    "hamming_to_x_true": 677
+  }
+}

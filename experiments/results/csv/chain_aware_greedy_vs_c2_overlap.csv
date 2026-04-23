@@ -1,0 +1,6 @@
+bank_id,c2_winning_branch_value,c2_winning_branch_value_2,c2_winner_tuple,greedy_kept_tuples,greedy_kept_full_c2_winner,greedy_winning_branch_value,greedy_winning_branch_value_2,greedy_winner_matches_c2_winner,greedy_kept_count
+a2_practical_default_large-seed17389297,1,1,"(1, 1)","[(0, 0), (0, 1)]",False,0,1,False,2
+a2_practical_default_large-seed735778920,1,0,"(1, 0)","[(0, 0), (0, 1)]",False,0,0,False,2
+a2_practical_default_large-seed406573151,0,1,"(0, 1)","[(0, 0), (0, 1)]",True,0,1,True,2
+a2_practical_default_large-seed708387027,1,1,"(1, 1)","[(0, 0), (0, 1)]",False,0,1,False,2
+a2_practical_default_large-seed1680255529,0,0,"(0, 0)","[(0, 0), (0, 1)]",True,0,0,True,2

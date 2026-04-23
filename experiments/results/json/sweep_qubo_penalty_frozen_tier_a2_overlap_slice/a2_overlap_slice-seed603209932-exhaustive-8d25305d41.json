@@ -1,0 +1,27 @@
+{
+  "run_id": "a2_overlap_slice-seed603209932-exhaustive-8d25305d41",
+  "bank_id": "a2_overlap_slice-seed603209932",
+  "instance_source_type": "oracle_residual_generator",
+  "qubo_params": {
+    "lambda_xor": 8.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 12.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "exhaustive",
+  "solve_time_sec": 145.74396319998777,
+  "best_energy": 8.0,
+  "verification": {
+    "accepted": false,
+    "reason": "failed residual XOR verification",
+    "reduced_ok": false,
+    "unary_ok": true,
+    "encoding_ok": true,
+    "full_unsat_count": 1,
+    "full_unsat_rate": 0.125,
+    "hamming_to_x_true": 5
+  }
+}

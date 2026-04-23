@@ -1,0 +1,27 @@
+{
+  "run_id": "a2_practical_default_large-seed2016717627-simulated_annealing-4b8de8a117",
+  "bank_id": "a2_practical_default_large-seed2016717627",
+  "instance_source_type": "oracle_residual_generator",
+  "qubo_params": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "solver_name": "simulated_annealing",
+  "solve_time_sec": 37.62657539997599,
+  "best_energy": 12.0,
+  "verification": {
+    "accepted": false,
+    "reason": "failed encoding-validity check",
+    "reduced_ok": true,
+    "unary_ok": true,
+    "encoding_ok": false,
+    "full_unsat_count": 0,
+    "full_unsat_rate": 0.0,
+    "hamming_to_x_true": 0
+  }
+}

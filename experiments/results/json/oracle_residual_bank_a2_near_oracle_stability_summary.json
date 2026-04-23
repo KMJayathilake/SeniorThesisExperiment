@@ -1,0 +1,14 @@
+{
+  "instance_source_type": "oracle_residual_generator",
+  "base_seed": 86421,
+  "families": [
+    "a2_near_oracle_stability"
+  ],
+  "funnel": {
+    "candidates_generated": 260,
+    "rejected_prebuild": 24,
+    "rejected_postbuild": 191,
+    "rejected_selection": 21,
+    "kept": 24
+  }
+}

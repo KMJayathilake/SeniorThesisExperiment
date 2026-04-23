@@ -1,0 +1,56 @@
+{
+  "greedy_top_k": 2,
+  "greedy_log_pruned_rows": true,
+  "pilot_bank_json": "experiments/results/json/pilot_bank_a1_hard_small.json",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a1_hard_small",
+  "qubo": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "qpu": {
+    "chain_strengths": [
+      8.0,
+      12.0
+    ],
+    "auto_scale_values": [
+      true
+    ],
+    "num_spin_reversal_transforms_values": [
+      0
+    ],
+    "num_reads": 150
+  },
+  "dwave": {
+    "token_env": "DWAVE_API_TOKEN"
+  },
+  "postprocess": {
+    "enabled": true,
+    "config": {
+      "chain_repair": "minimize_energy",
+      "deduplicate_before_mqc": true,
+      "mqc_top_k_unique": 256,
+      "enable_steepest_descent": true,
+      "enable_mqc": true,
+      "enable_rmqc": false,
+      "rmqc_rounds": 5,
+      "rmqc_seed": 42,
+      "require_encoding_validity": true
+    }
+  },
+  "baselines": {
+    "direct_qpu_csv": "experiments/results/csv/qpu_pilot_results_a1_hard_small_post.csv",
+    "sa_csv": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a1_hard_small.csv"
+  },
+  "output": {
+    "per_branch_csv": "experiments/results/csv/chain_aware_greedy_a1_hard_small_post_per_branch.csv",
+    "per_bank_csv": "experiments/results/csv/chain_aware_greedy_a1_hard_small_post_per_bank.csv",
+    "compare_csv": "experiments/results/csv/chain_aware_greedy_a1_hard_small_post_vs_direct_qpu_vs_sa.csv",
+    "summary_json": "experiments/results/json/chain_aware_greedy_a1_hard_small_post_summary.json",
+    "detail_json_dir": "experiments/results/json/chain_aware_greedy_a1_hard_small_post_branch_details/"
+  }
+}

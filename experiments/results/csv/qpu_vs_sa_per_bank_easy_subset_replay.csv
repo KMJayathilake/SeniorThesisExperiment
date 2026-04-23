@@ -1,0 +1,6 @@
+bank_id,qubo_N_total,qubo_Achain,qubo_Axor,qubo_Aenc,r,m_prime,qpu_chain_strength,qpu_auto_scale,qpu_accepted_rate,qpu_reduced_pass_rate,qpu_full_unsat_rate,qpu_hamming,sa_accepted_rate,sa_reduced_pass_rate,sa_full_unsat_rate,sa_hamming,delta_accepted_rate_qpu_minus_sa,delta_reduced_rate_qpu_minus_sa,delta_unsat_qpu_minus_sa,delta_hamming_qpu_minus_sa
+a2_practical_default_large-seed1680255529,33,6,6,4,17,12,12.0,True,0.0,0.0,0.3796666666666671,,1.0,1.0,0.0,6.0,-1.0,-1.0,0.3796666666666671,
+a2_practical_default_large-seed17389297,30,6,6,4,14,12,12.0,True,0.0,0.0,0.4618333333333337,,1.0,1.0,0.0,0.0,-1.0,-1.0,0.4618333333333337,
+a2_practical_default_large-seed406573151,32,5,5,4,18,14,12.0,True,0.0,0.0,0.3784285714285716,,1.0,1.0,0.0,1.0,-1.0,-1.0,0.3784285714285716,
+a2_practical_default_large-seed708387027,32,7,7,4,14,12,12.0,True,0.0,0.002,0.4541666666666663,,1.0,1.0,0.0,8.0,-1.0,-0.998,0.4541666666666663,
+a2_practical_default_large-seed735778920,30,6,6,4,14,14,8.0,True,0.0,0.0,0.4264285714285712,,1.0,1.0,0.0,0.0,-1.0,-1.0,0.4264285714285712,

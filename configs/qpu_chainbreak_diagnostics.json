@@ -1,0 +1,8 @@
+{
+  "qpu_csv": "experiments/results/csv/qpu_pilot_results_tuning.csv",
+  "out_chain_csv": "experiments/results/csv/qpu_chainbreak_per_chain.csv",
+  "out_bin_csv": "experiments/results/csv/qpu_chainbreak_bins.csv",
+  "out_bank_csv": "experiments/results/csv/qpu_chainbreak_per_bank.csv",
+  "out_json": "experiments/results/json/qpu_chainbreak_diagnostics_summary.json"
+}
+

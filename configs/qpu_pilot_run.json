@@ -1,0 +1,27 @@
+{
+  "pilot_bank_json": "experiments/results/json/qpu_pilot_bank.json",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+  "qubo": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "qpu": {
+    "chain_strengths": [1.5, 2.0, 3.0],
+    "num_reads": 150,
+    "num_spin_reversal_transforms": 0,
+    "auto_scale": true
+  },
+  "dwave": {
+    "token_env": "DWAVE_API_TOKEN"
+  },
+  "output": {
+    "csv_path": "experiments/results/csv/qpu_pilot_results.csv",
+    "json_dir": "experiments/results/json/qpu_pilot_results/"
+  }
+}
+

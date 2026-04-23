@@ -1,0 +1,35 @@
+{
+  "branch_depth": 1,
+  "pilot_bank_json": "experiments/results/json/qpu_easy_subset_bank_smoke.json",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a2_practical_default_large",
+  "qubo": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "qpu": {
+    "chain_strengths": [8.0, 12.0],
+    "auto_scale_values": [true],
+    "num_spin_reversal_transforms_values": [0],
+    "num_reads": 300
+  },
+  "dwave": {
+    "token_env": "DWAVE_API_TOKEN"
+  },
+  "baselines": {
+    "direct_qpu_csv": "experiments/results/csv/qpu_pilot_results_easy_subset_replay.csv",
+    "sa_csv": "experiments/results/csv/sweep_qubo_penalty_frozen_tier_a2_practical_default_large.csv"
+  },
+  "output": {
+    "per_branch_csv": "experiments/results/csv/chain_aware_branch_results_per_branch_smoke.csv",
+    "per_bank_csv": "experiments/results/csv/chain_aware_branch_results_per_bank_smoke.csv",
+    "compare_csv": "experiments/results/csv/chain_aware_vs_direct_qpu_vs_sa_smoke.csv",
+    "summary_json": "experiments/results/json/chain_aware_summary_smoke.json",
+    "detail_json_dir": "experiments/results/json/chain_aware_branch_details_smoke/"
+  }
+}
+

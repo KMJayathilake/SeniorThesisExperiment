@@ -1,0 +1,37 @@
+{
+  "pilot_bank_json": "experiments/results/json/pilot_bank_a1_hard_small.json",
+  "bank_dir": "experiments/frozen_banks_oracle_residual_a1_hard_small",
+  "qubo": {
+    "lambda_xor": 12.0,
+    "lambda_unary": 10.0,
+    "mu_xor": 24.0,
+    "lambda_encoding": 12.0,
+    "mu_encoding": 12.0,
+    "bias_gamma": 0.0,
+    "bias_llr_clip": 6.0
+  },
+  "hybrid": {
+    "time_limit_s": 5.0
+  },
+  "dwave": {
+    "token_env": "DWAVE_API_TOKEN"
+  },
+  "postprocess": {
+    "enabled": true,
+    "config": {
+      "chain_repair": "minimize_energy",
+      "deduplicate_before_mqc": true,
+      "mqc_top_k_unique": 256,
+      "enable_steepest_descent": true,
+      "enable_mqc": true,
+      "enable_rmqc": false,
+      "rmqc_rounds": 5,
+      "rmqc_seed": 42,
+      "require_encoding_validity": true
+    }
+  },
+  "output": {
+    "csv_path": "experiments/results/csv/qpu_hybrid_a1_hard_small_post.csv",
+    "json_dir": "experiments/results/json/qpu_hybrid_a1_hard_small_post/"
+  }
+}

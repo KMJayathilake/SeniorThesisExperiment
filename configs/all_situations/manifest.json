@@ -1,0 +1,39 @@
+{
+  "situations": {
+    "a1_easy": {
+      "direct_qpu": "configs/all_situations/qpu_direct_a1_easy_post.json",
+      "chain_aware_c1": "configs/all_situations/qpu_chain_aware_c1_a1_easy_post.json",
+      "chain_aware_c2": "configs/all_situations/qpu_chain_aware_c2_a1_easy_post.json",
+      "chain_aware_greedy": "configs/all_situations/qpu_chain_aware_greedy_a1_easy_post.json",
+      "hybrid": "configs/all_situations/qpu_hybrid_a1_easy_post.json"
+    },
+    "a1_mixed": {
+      "direct_qpu": "configs/all_situations/qpu_direct_a1_mixed_post.json",
+      "chain_aware_c1": "configs/all_situations/qpu_chain_aware_c1_a1_mixed_post.json",
+      "chain_aware_c2": "configs/all_situations/qpu_chain_aware_c2_a1_mixed_post.json",
+      "chain_aware_greedy": "configs/all_situations/qpu_chain_aware_greedy_a1_mixed_post.json",
+      "hybrid": "configs/all_situations/qpu_hybrid_a1_mixed_post.json"
+    },
+    "a1_hard_small": {
+      "direct_qpu": "configs/all_situations/qpu_direct_a1_hard_small_post.json",
+      "chain_aware_c1": "configs/all_situations/qpu_chain_aware_c1_a1_hard_small_post.json",
+      "chain_aware_c2": "configs/all_situations/qpu_chain_aware_c2_a1_hard_small_post.json",
+      "chain_aware_greedy": "configs/all_situations/qpu_chain_aware_greedy_a1_hard_small_post.json",
+      "hybrid": "configs/all_situations/qpu_hybrid_a1_hard_small_post.json"
+    },
+    "a2_near_oracle": {
+      "direct_qpu": "configs/all_situations/qpu_direct_a2_near_oracle_post.json",
+      "chain_aware_c1": "configs/all_situations/qpu_chain_aware_c1_a2_near_oracle_post.json",
+      "chain_aware_c2": "configs/all_situations/qpu_chain_aware_c2_a2_near_oracle_post.json",
+      "chain_aware_greedy": "configs/all_situations/qpu_chain_aware_greedy_a2_near_oracle_post.json",
+      "hybrid": "configs/all_situations/qpu_hybrid_a2_near_oracle_post.json"
+    },
+    "a2_overlap_slice": {
+      "direct_qpu": "configs/all_situations/qpu_direct_a2_overlap_slice_post.json",
+      "chain_aware_c1": "configs/all_situations/qpu_chain_aware_c1_a2_overlap_slice_post.json",
+      "chain_aware_c2": "configs/all_situations/qpu_chain_aware_c2_a2_overlap_slice_post.json",
+      "chain_aware_greedy": "configs/all_situations/qpu_chain_aware_greedy_a2_overlap_slice_post.json",
+      "hybrid": "configs/all_situations/qpu_hybrid_a2_overlap_slice_post.json"
+    }
+  }
+}
